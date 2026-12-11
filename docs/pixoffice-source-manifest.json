@@ -1,0 +1,168 @@
+{
+  "reviewedOn": "2026-10-19",
+  "officialRepository": "https://github.com/workbzw/pixoffice",
+  "referenceCommit": "1f9baee961d33ecb7bcd50dc98182fa72f128254",
+  "sourceCommitMethod": "Official GitHub default-branch currentOid from repository page; upstream raw files fetched at exact commit",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 teejoo",
+  "softwareLicenseSaved": "pixoffice-LICENSE.txt",
+  "upstreamLicenseNotesSaved": "pixoffice-upstream-license-notes.txt",
+  "reviewedFiles": [
+    {
+      "path": "LICENSE",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/LICENSE",
+      "sha256": "996ff8793a1db76f7e59007d6302c87b514853de765aa40da7eb26955c54593e",
+      "bytes": 1063
+    },
+    {
+      "path": "licenses/README.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/licenses/README.md",
+      "sha256": "7dc70d1d0a19bd47e6548b5f8de694cc0002b5a93b10f69f73e36fad8837b948",
+      "bytes": 1420
+    },
+    {
+      "path": "README.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/README.md",
+      "sha256": "776601529242c970e9202b1a1a0dc2e8aa530a105550572cf91b71c4d0f7b31c",
+      "bytes": 3462
+    },
+    {
+      "path": "docs/architecture/README.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/docs/architecture/README.md",
+      "sha256": "8dc96f99acc0c8590d4793aebf8bad70eacbe4bb5354c0fb228bbd4b6a214ba2",
+      "bytes": 10039
+    },
+    {
+      "path": "docs/plugin-runtime.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/docs/plugin-runtime.md",
+      "sha256": "4c87ab2e618e5d6f7220d4b9afad29553521435278c3fb4350ab943e640444ba",
+      "bytes": 18597
+    },
+    {
+      "path": "integration/README.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/integration/README.md",
+      "sha256": "7107d1d39a964130ba284eaec4b78ce6c43205c33510590ec5d1662b253ffa88",
+      "bytes": 2565
+    },
+    {
+      "path": "packages/runtime/package.json",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/package.json",
+      "sha256": "6b9ddcab7eec274c89e0baeb3ed8b946a0f12ee8b6ec6dc05f48e599b176a9be",
+      "bytes": 2438
+    },
+    {
+      "path": "packages/protocol/package.json",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/protocol/package.json",
+      "sha256": "15a6583adc558fc90c5d477eeff1847a93147a83934b0ae3df24d64a363fb175",
+      "bytes": 1004
+    },
+    {
+      "path": "packages/runtime/src/index.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/index.ts",
+      "sha256": "a6d7a09c9fc62dcd69e812a2c3ceb7cb1356450bbc7dfc6815535b1a5fb37dd6",
+      "bytes": 986
+    },
+    {
+      "path": "packages/runtime/src/orthogonalPath.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/orthogonalPath.ts",
+      "sha256": "afaf5cd9404e5e6c246f110978f8f2bbb5c131a7e0b801e725653d35914a4ca8",
+      "bytes": 2103
+    },
+    {
+      "path": "packages/runtime/src/navigation.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/navigation.ts",
+      "sha256": "1a32147f1ecff0f5c3f5d719948f4318fe7c0e855cec07e5bbc286d0782d1733",
+      "bytes": 10179
+    },
+    {
+      "path": "packages/runtime/src/createSceneRuntime.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/createSceneRuntime.ts",
+      "sha256": "92ea9b3e751d63ea4bd8a87b775b5eb08ec75a82e14234aad0b51d38957169c9",
+      "bytes": 880
+    },
+    {
+      "path": "packages/runtime/src/SceneRuntime.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/SceneRuntime.ts",
+      "sha256": "d735281e9f1faf62e1efefcfcb417f658bd4a072d84739985e7b7895653c0f20",
+      "bytes": 42972
+    },
+    {
+      "path": "packages/runtime/src/builtin/primitives.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/builtin/primitives.ts",
+      "sha256": "8403d710ff6999d47287eaf4b8a5aa8ef18f88fe070f8ffbf53a975a0bc83947",
+      "bytes": 1613
+    },
+    {
+      "path": "packages/runtime/src/resources.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/resources.ts",
+      "sha256": "88879ee4554731cf08e97f7dcc36839f92abbb82dc408b9852ef010013cdd1e1",
+      "bytes": 1541
+    },
+    {
+      "path": "packages/runtime/src/cellMovement.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/packages/runtime/src/cellMovement.ts",
+      "sha256": "37a97edbd0b13cdd6b78e4f86ae7387db8f9780cee038cf120b65a9c72ae3d5b",
+      "bytes": 1756
+    },
+    {
+      "path": "example/isolated-scene/src/world.ts",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/example/isolated-scene/src/world.ts",
+      "sha256": "92a1579256f6c65b636347c9f4a320f95b4c664fe2579eedbd13402e2b7c3da2",
+      "bytes": 1245
+    },
+    {
+      "path": "integration/docs/dashboard-integration.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/integration/docs/dashboard-integration.md",
+      "sha256": "ce36e7da55a468a9f30318e47bbefe4f118c7a38d626d831337f9d25de2f7510",
+      "bytes": 7511
+    },
+    {
+      "path": "integration/docs/office-integration.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/integration/docs/office-integration.md",
+      "sha256": "1afaa22138550be2b328a8fd3070de3bd24a2115555748be032ab1a01a09ac6d",
+      "bytes": 29514
+    },
+    {
+      "path": "integration/docs/message-relay.md",
+      "url": "https://github.com/workbzw/pixoffice/blob/1f9baee961d33ecb7bcd50dc98182fa72f128254/integration/docs/message-relay.md",
+      "sha256": "4d3e13dc91259d685e5e0534561649d6671dbf2449175a13dbacef242890d8a4",
+      "bytes": 11947
+    }
+  ],
+  "artworkStatus": "Not included. Upstream explicitly requires separate artwork authorization; software notices do not establish artwork rights.",
+  "scope": "Source/API review; localized exact-commit orthogonal path helper with type-only import adaptation. No full runtime, artwork, IoT adapter or business server integrated by this reviewer.",
+  "actualReuse": [
+    {
+      "officialRepository": "https://github.com/workbzw/pixoffice",
+      "commit": "1f9baee961d33ecb7bcd50dc98182fa72f128254",
+      "upstreamPath": "packages/runtime/src/orthogonalPath.ts",
+      "upstreamSha256": "afaf5cd9404e5e6c246f110978f8f2bbb5c131a7e0b801e725653d35914a4ca8",
+      "localPath": "ui/vendor/pixoffice/orthogonalPath.ts",
+      "localSha256": "ca895ec63ceb92c0c98f949b7c467f48ea265ec1474162dee94518e35a752832",
+      "license": "MIT",
+      "licenseSha256": "996ff8793a1db76f7e59007d6302c87b514853de765aa40da7eb26955c54593e",
+      "changes": [
+        "Added copyright/source/commit header.",
+        "Changed type-only Point import from ./model.ts to local ./point.ts.",
+        "No function implementation changes."
+      ],
+      "exports": [
+        "pathDistance",
+        "axisAligned",
+        "compactPath",
+        "comparePaths",
+        "elbowPaths",
+        "shortenPath"
+      ],
+      "runtimeDependencies": [],
+      "notIncluded": [
+        "React",
+        "PixiJS",
+        "office/character artwork",
+        "A* implementation",
+        "SceneRuntime/scheduling",
+        "HTTP/SSE adapters"
+      ]
+    }
+  ]
+}

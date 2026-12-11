@@ -1,0 +1,1025 @@
+{
+  "checkedOn": "2026-10-19",
+  "metafile": "docs/graph-bundle-inputs.json",
+  "metafileSha256": "f2210032c6f3bb29637a129fd134166603970a132efe3fce0f0805e7c4f3810b",
+  "criterion": "node_modules inputs with bytesInOutput > 0 in graph-vendor.js output; source inputs parsed but fully removed are not counted as runtime contribution",
+  "bundle": {
+    "path": "dist/assets/vendor/graph-vendor.js",
+    "bytes": 1641694,
+    "sha256": "4b7772cbb1f44437d2c02d0e7c9ca8df7ece8aa9f1fd2dd0d2f3e8f5571e8e6a"
+  },
+  "legalComments": {
+    "path": "dist/assets/vendor/graph-vendor.js.LEGAL.txt",
+    "sha256": "572e7d807ecc077572ebb0aa92dcf2652f3f7cc0dfb932d5e7f7cc414e0fc320",
+    "linkedFromBundle": true
+  },
+  "distributedNotice": {
+    "path": "dist/assets/vendor/THIRD-PARTY-UI-LICENSES.txt",
+    "sha256": "93f25d7d51f6b00a953aab9565a8178617b32bc0b58b642b4bd8f76fcffc1039",
+    "scope": "43-package installed tree superset of the 40-package runtime bundle",
+    "httpCheck": {
+      "url": "http://127.0.0.1:4180/assets/vendor/THIRD-PARTY-UI-LICENSES.txt",
+      "status": 200,
+      "bytes": 52039,
+      "matchesFile": true
+    },
+    "linkedFromBundle": true
+  },
+  "packages": [
+    {
+      "name": "3d-force-graph",
+      "version": "1.80.1",
+      "license": "MIT",
+      "installedPath": "node_modules/3d-force-graph",
+      "lockfileIntegrity": "sha512-8+JcH/K1MkVncxthCVg1vdNY49PSUY7gPMlFzBHJD91AmofqqxZNnVo5RfY61BShwZk6koqyYK7f5hp+NT6utQ==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/3d-force-graph--1.80.1--LICENSE",
+          "sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 8926,
+      "inputFiles": [
+        "node_modules/3d-force-graph/dist/3d-force-graph.mjs"
+      ]
+    },
+    {
+      "name": "@babel/runtime",
+      "version": "7.29.10",
+      "license": "MIT",
+      "installedPath": "node_modules/@babel/runtime",
+      "lockfileIntegrity": "sha512-NpugTzbKgGrNe45Ui32cN8vCFFMxVtP/9rtfwv0nP5FRDAjvYBxJcLVpYA9mr1jxP6cnIT7x9LUzuDTbWYYNRA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/@babel--runtime--7.29.10--LICENSE",
+          "sha256": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 1566,
+      "inputFiles": [
+        "node_modules/@babel/runtime/helpers/esm/extends.js",
+        "node_modules/@babel/runtime/helpers/esm/assertThisInitialized.js",
+        "node_modules/@babel/runtime/helpers/esm/setPrototypeOf.js",
+        "node_modules/@babel/runtime/helpers/esm/inheritsLoose.js",
+        "node_modules/@babel/runtime/helpers/esm/getPrototypeOf.js",
+        "node_modules/@babel/runtime/helpers/esm/isNativeFunction.js",
+        "node_modules/@babel/runtime/helpers/esm/isNativeReflectConstruct.js",
+        "node_modules/@babel/runtime/helpers/esm/construct.js",
+        "node_modules/@babel/runtime/helpers/esm/wrapNativeSuper.js"
+      ]
+    },
+    {
+      "name": "@tweenjs/tween.js",
+      "version": "25.0.0",
+      "license": "MIT",
+      "installedPath": "node_modules/@tweenjs/tween.js",
+      "lockfileIntegrity": "sha512-XKLA6syeBUaPzx4j3qwMqzzq+V4uo72BnlbOjmuljLrRqdsd3qnzvZZoxvMHZ23ndsRS4aufU6JOZYpCbU6T1A==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/@tweenjs--tween.js--25.0.0--LICENSE",
+          "sha256": "c95fecd88f2709bfc34e4d1f1ccc36d17048990e6ba26c283cfecdef0432936b"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 12605,
+      "inputFiles": [
+        "node_modules/@tweenjs/tween.js/dist/tween.esm.js"
+      ]
+    },
+    {
+      "name": "accessor-fn",
+      "version": "1.5.3",
+      "license": "MIT",
+      "installedPath": "node_modules/accessor-fn",
+      "lockfileIntegrity": "sha512-rkAofCwe/FvYFUlMB0v0gWmhqtfAtV1IUkdPbfhTUyYniu5LrC0A0UJkTH0Jv3S8SvwkmfuAlY+mQIJATdocMA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/accessor-fn--1.5.3--LICENSE",
+          "sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 118,
+      "inputFiles": [
+        "node_modules/accessor-fn/dist/accessor-fn.mjs"
+      ]
+    },
+    {
+      "name": "bezier-js",
+      "version": "6.1.4",
+      "license": "MIT",
+      "installedPath": "node_modules/bezier-js",
+      "lockfileIntegrity": "sha512-PA0FW9ZpcHbojUCMu28z9Vg/fNkwTj5YhusSAjHHDfHDGLxJ6YUKrAN2vk1fP2MMOxVw4Oko16FMlRGVBGqLKg==",
+      "licenseFiles": [],
+      "licenseDeclarations": [
+        {
+          "source": "package.json, src/bezier.js header, README.md License section",
+          "saved": "installed-packages/bezier-js--6.1.4--LICENSE-DECLARATION.txt",
+          "sha256": "8f121e19948a80b6b2478dad19f2b86570096af0bd73497eee4e1253616d14f5",
+          "kind": "upstream_declaration_not_full_license"
+        }
+      ],
+      "bytesInOutput": 21117,
+      "inputFiles": [
+        "node_modules/bezier-js/src/utils.js",
+        "node_modules/bezier-js/src/poly-bezier.js",
+        "node_modules/bezier-js/src/bezier.js"
+      ]
+    },
+    {
+      "name": "canvas-color-tracker",
+      "version": "1.3.2",
+      "license": "MIT",
+      "installedPath": "node_modules/canvas-color-tracker",
+      "lockfileIntegrity": "sha512-ryQkDX26yJ3CXzb3hxUVNlg1NKE4REc5crLBq661Nxzr8TNd236SaEf2ffYLXyI5tSABSeguHLqcVq4vf9L3Zg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/canvas-color-tracker--1.3.2--LICENSE",
+          "sha256": "5b6dc9ce44c7b73620b191c567339212bd00537af46fdedaf98304c34214cc9c"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 2838,
+      "inputFiles": [
+        "node_modules/canvas-color-tracker/dist/canvas-color-tracker.mjs"
+      ]
+    },
+    {
+      "name": "d3-array",
+      "version": "3.2.4",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-array",
+      "lockfileIntegrity": "sha512-tdQAmyA18i4J7wprpYq8ClcxZy3SC31QMeByyCFyRt7BVHdREQZ5lpzoe5mFEYZUWe+oq8HBvk9JjpibyEV4Jg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-array--3.2.4--LICENSE",
+          "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 497,
+      "inputFiles": [
+        "node_modules/d3-array/src/max.js",
+        "node_modules/d3-array/src/min.js",
+        "node_modules/d3-array/src/sum.js"
+      ]
+    },
+    {
+      "name": "d3-binarytree",
+      "version": "1.0.2",
+      "license": "MIT",
+      "installedPath": "node_modules/d3-binarytree",
+      "lockfileIntegrity": "sha512-cElUNH+sHu95L04m92pG73t2MEJXKu+GeKUN1TJkFsu93E5W8E9Sc3kHEGJKgenGvj19m6upSn2EunvMgMD2Yw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-binarytree--1.0.2--LICENSE",
+          "sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 3783,
+      "inputFiles": [
+        "node_modules/d3-binarytree/src/add.js",
+        "node_modules/d3-binarytree/src/cover.js",
+        "node_modules/d3-binarytree/src/data.js",
+        "node_modules/d3-binarytree/src/extent.js",
+        "node_modules/d3-binarytree/src/half.js",
+        "node_modules/d3-binarytree/src/find.js",
+        "node_modules/d3-binarytree/src/remove.js",
+        "node_modules/d3-binarytree/src/root.js",
+        "node_modules/d3-binarytree/src/size.js",
+        "node_modules/d3-binarytree/src/visit.js",
+        "node_modules/d3-binarytree/src/visitAfter.js",
+        "node_modules/d3-binarytree/src/x.js",
+        "node_modules/d3-binarytree/src/binarytree.js"
+      ]
+    },
+    {
+      "name": "d3-color",
+      "version": "3.1.0",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-color",
+      "lockfileIntegrity": "sha512-zg/chbXyeBtMQ1LbD/WSoW2DpC3I0mpmPdW+ynRTj/x2DAWYrIY7qeZIHidozwV24m4iavr15lNwIwLxRmOxhA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-color--3.1.0--LICENSE",
+          "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 7265,
+      "inputFiles": [
+        "node_modules/d3-color/src/define.js",
+        "node_modules/d3-color/src/color.js"
+      ]
+    },
+    {
+      "name": "d3-dispatch",
+      "version": "3.0.1",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-dispatch",
+      "lockfileIntegrity": "sha512-rzUyPU/S7rwUflMyLc1ETDeBj0NRuHKKAcvukozwhshr6g6c5d8zh4c2gQjY2bZ0dXeGLWc1PF174P2tVvKhfg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-dispatch--3.0.1--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 1550,
+      "inputFiles": [
+        "node_modules/d3-dispatch/src/dispatch.js"
+      ]
+    },
+    {
+      "name": "d3-drag",
+      "version": "3.0.0",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-drag",
+      "lockfileIntegrity": "sha512-pWbUJLdETVA8lQNJecMxoXfH6x+mO2UQo8rSmZ+QqxcbyA3hfeprFgIT//HW2nlHChWeIIMwS2Fq+gEARkhTkg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-drag--3.0.0--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 3688,
+      "inputFiles": [
+        "node_modules/d3-drag/src/noevent.js",
+        "node_modules/d3-drag/src/nodrag.js",
+        "node_modules/d3-drag/src/constant.js",
+        "node_modules/d3-drag/src/event.js",
+        "node_modules/d3-drag/src/drag.js"
+      ]
+    },
+    {
+      "name": "d3-ease",
+      "version": "3.0.1",
+      "license": "BSD-3-Clause",
+      "installedPath": "node_modules/d3-ease",
+      "lockfileIntegrity": "sha512-wR/XK3D3XcLIZwpbvQwQ5fK+8Ykds1ip7A2Txe0yxncXSdq1L9skcG7blcedkOX+ZcgxGAmLX1FrRGbADwzi0w==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-ease--3.0.1--LICENSE",
+          "sha256": "b989d9085148d21ff64a75e14462aefa06b2589a55553b07b1460c70081c7d08"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 54,
+      "inputFiles": [
+        "node_modules/d3-ease/src/cubic.js"
+      ]
+    },
+    {
+      "name": "d3-force-3d",
+      "version": "3.0.6",
+      "license": "MIT",
+      "installedPath": "node_modules/d3-force-3d",
+      "lockfileIntegrity": "sha512-4tsKHUPLOVkyfEffZo1v6sFHvGFwAIIjt/W8IThbp08DYAsXZck+2pSHEG5W1+gQgEvFLdZkYvmJAbRM2EzMnA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-force-3d--3.0.6--LICENSE",
+          "sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 7209,
+      "inputFiles": [
+        "node_modules/d3-force-3d/src/center.js",
+        "node_modules/d3-force-3d/src/constant.js",
+        "node_modules/d3-force-3d/src/jiggle.js",
+        "node_modules/d3-force-3d/src/link.js",
+        "node_modules/d3-force-3d/src/lcg.js",
+        "node_modules/d3-force-3d/src/simulation.js",
+        "node_modules/d3-force-3d/src/manyBody.js",
+        "node_modules/d3-force-3d/src/radial.js"
+      ]
+    },
+    {
+      "name": "d3-interpolate",
+      "version": "3.0.1",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-interpolate",
+      "lockfileIntegrity": "sha512-3bYs1rOD33uo8aqJfKP3JWPAibgw8Zm2+L9vBKEHJ2Rg+viTR7o5Mmv5mZcieN+FRYaAOWX5SJATX6k1PWz72g==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-interpolate--3.0.1--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 4442,
+      "inputFiles": [
+        "node_modules/d3-interpolate/src/basis.js",
+        "node_modules/d3-interpolate/src/basisClosed.js",
+        "node_modules/d3-interpolate/src/constant.js",
+        "node_modules/d3-interpolate/src/color.js",
+        "node_modules/d3-interpolate/src/rgb.js",
+        "node_modules/d3-interpolate/src/number.js",
+        "node_modules/d3-interpolate/src/string.js",
+        "node_modules/d3-interpolate/src/transform/decompose.js",
+        "node_modules/d3-interpolate/src/transform/parse.js",
+        "node_modules/d3-interpolate/src/transform/index.js",
+        "node_modules/d3-interpolate/src/zoom.js"
+      ]
+    },
+    {
+      "name": "d3-octree",
+      "version": "1.1.0",
+      "license": "MIT",
+      "installedPath": "node_modules/d3-octree",
+      "lockfileIntegrity": "sha512-F8gPlqpP+HwRPMO/8uOu5wjH110+6q4cgJvgJT6vlpy3BEaDIKlTZrgHKZSp/i1InRpVfh4puY/kvL6MxK930A==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-octree--1.1.0--LICENSE",
+          "sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 7040,
+      "inputFiles": [
+        "node_modules/d3-octree/src/add.js",
+        "node_modules/d3-octree/src/cover.js",
+        "node_modules/d3-octree/src/data.js",
+        "node_modules/d3-octree/src/extent.js",
+        "node_modules/d3-octree/src/octant.js",
+        "node_modules/d3-octree/src/find.js",
+        "node_modules/d3-octree/src/findAll.js",
+        "node_modules/d3-octree/src/remove.js",
+        "node_modules/d3-octree/src/root.js",
+        "node_modules/d3-octree/src/size.js",
+        "node_modules/d3-octree/src/visit.js",
+        "node_modules/d3-octree/src/visitAfter.js",
+        "node_modules/d3-octree/src/x.js",
+        "node_modules/d3-octree/src/y.js",
+        "node_modules/d3-octree/src/z.js",
+        "node_modules/d3-octree/src/octree.js"
+      ]
+    },
+    {
+      "name": "d3-quadtree",
+      "version": "3.0.1",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-quadtree",
+      "lockfileIntegrity": "sha512-04xDrxQTDTCFwP5H6hRhsRcb9xxv2RzkcsygFzmkSIOJy3PeRJP7sNk3VRIbKXcog561P9oU0/rVH6vDROAgUw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-quadtree--3.0.1--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 5004,
+      "inputFiles": [
+        "node_modules/d3-quadtree/src/add.js",
+        "node_modules/d3-quadtree/src/cover.js",
+        "node_modules/d3-quadtree/src/data.js",
+        "node_modules/d3-quadtree/src/extent.js",
+        "node_modules/d3-quadtree/src/quad.js",
+        "node_modules/d3-quadtree/src/find.js",
+        "node_modules/d3-quadtree/src/remove.js",
+        "node_modules/d3-quadtree/src/root.js",
+        "node_modules/d3-quadtree/src/size.js",
+        "node_modules/d3-quadtree/src/visit.js",
+        "node_modules/d3-quadtree/src/visitAfter.js",
+        "node_modules/d3-quadtree/src/x.js",
+        "node_modules/d3-quadtree/src/y.js",
+        "node_modules/d3-quadtree/src/quadtree.js"
+      ]
+    },
+    {
+      "name": "d3-scale",
+      "version": "4.0.2",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-scale",
+      "lockfileIntegrity": "sha512-GZW464g1SH7ag3Y7hXjf8RoUuAFIqklOAq3MRl4OaWabTFJY9PN/E1YklhXLh+OQ3fM9yS2nOkCoS+WLZ6kvxQ==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-scale--4.0.2--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 644,
+      "inputFiles": [
+        "node_modules/d3-scale/src/init.js",
+        "node_modules/d3-scale/src/ordinal.js"
+      ]
+    },
+    {
+      "name": "d3-scale-chromatic",
+      "version": "3.1.0",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-scale-chromatic",
+      "lockfileIntegrity": "sha512-A3s5PWiZ9YCXFye1o246KoscMWqf8BsD9eRiJ3He7C9OBaxKhAd5TFCdEx/7VbKtxxTsu//1mMJFrEt572cEyQ==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-scale-chromatic--3.1.0--LICENSE",
+          "sha256": "0986d93944902cca9af86824b6a641b4b7c2d10602fc510c433a8bcd443919fe"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 185,
+      "inputFiles": [
+        "node_modules/d3-scale-chromatic/src/colors.js",
+        "node_modules/d3-scale-chromatic/src/categorical/Paired.js"
+      ]
+    },
+    {
+      "name": "d3-selection",
+      "version": "3.0.0",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-selection",
+      "lockfileIntegrity": "sha512-fmTRWbNMmsmWq6xJV8D19U/gw/bwrHfNXxrIN+HfZgnzqTHp9jOmKMhsTUjXOJnZOdZY9Q28y4yebKzqDKlxlQ==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-selection--3.0.0--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 12651,
+      "inputFiles": [
+        "node_modules/d3-selection/src/namespaces.js",
+        "node_modules/d3-selection/src/namespace.js",
+        "node_modules/d3-selection/src/creator.js",
+        "node_modules/d3-selection/src/selector.js",
+        "node_modules/d3-selection/src/selection/select.js",
+        "node_modules/d3-selection/src/array.js",
+        "node_modules/d3-selection/src/selectorAll.js",
+        "node_modules/d3-selection/src/selection/selectAll.js",
+        "node_modules/d3-selection/src/matcher.js",
+        "node_modules/d3-selection/src/selection/selectChild.js",
+        "node_modules/d3-selection/src/selection/selectChildren.js",
+        "node_modules/d3-selection/src/selection/filter.js",
+        "node_modules/d3-selection/src/selection/sparse.js",
+        "node_modules/d3-selection/src/selection/enter.js",
+        "node_modules/d3-selection/src/constant.js",
+        "node_modules/d3-selection/src/selection/data.js",
+        "node_modules/d3-selection/src/selection/exit.js",
+        "node_modules/d3-selection/src/selection/join.js",
+        "node_modules/d3-selection/src/selection/merge.js",
+        "node_modules/d3-selection/src/selection/order.js",
+        "node_modules/d3-selection/src/selection/sort.js",
+        "node_modules/d3-selection/src/selection/call.js",
+        "node_modules/d3-selection/src/selection/nodes.js",
+        "node_modules/d3-selection/src/selection/node.js",
+        "node_modules/d3-selection/src/selection/size.js",
+        "node_modules/d3-selection/src/selection/empty.js",
+        "node_modules/d3-selection/src/selection/each.js",
+        "node_modules/d3-selection/src/selection/attr.js",
+        "node_modules/d3-selection/src/window.js",
+        "node_modules/d3-selection/src/selection/style.js",
+        "node_modules/d3-selection/src/selection/property.js",
+        "node_modules/d3-selection/src/selection/classed.js",
+        "node_modules/d3-selection/src/selection/text.js",
+        "node_modules/d3-selection/src/selection/html.js",
+        "node_modules/d3-selection/src/selection/raise.js",
+        "node_modules/d3-selection/src/selection/lower.js",
+        "node_modules/d3-selection/src/selection/append.js",
+        "node_modules/d3-selection/src/selection/insert.js",
+        "node_modules/d3-selection/src/selection/remove.js",
+        "node_modules/d3-selection/src/selection/clone.js",
+        "node_modules/d3-selection/src/selection/datum.js",
+        "node_modules/d3-selection/src/selection/on.js",
+        "node_modules/d3-selection/src/selection/dispatch.js",
+        "node_modules/d3-selection/src/selection/iterator.js",
+        "node_modules/d3-selection/src/selection/index.js",
+        "node_modules/d3-selection/src/select.js",
+        "node_modules/d3-selection/src/sourceEvent.js",
+        "node_modules/d3-selection/src/pointer.js"
+      ]
+    },
+    {
+      "name": "d3-timer",
+      "version": "3.0.1",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-timer",
+      "lockfileIntegrity": "sha512-ndfJ/JxxMd3nw31uyKoY2naivF+r29V+Lc0svZxe1JvvIRmi8hUsrMvdOwgS1o6uBHmiz91geQ0ylPP0aj1VUA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-timer--3.0.1--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 1407,
+      "inputFiles": [
+        "node_modules/d3-timer/src/timer.js",
+        "node_modules/d3-timer/src/timeout.js"
+      ]
+    },
+    {
+      "name": "d3-transition",
+      "version": "3.0.1",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-transition",
+      "lockfileIntegrity": "sha512-ApKvfjsSR6tg06xrL434C0WydLr7JewBB3V+/39RMHsaXTOG0zmt/OAXeng5M5LBm0ojmxJrpomQVZ1aPvBL4w==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-transition--3.0.1--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 10967,
+      "inputFiles": [
+        "node_modules/d3-transition/src/transition/schedule.js",
+        "node_modules/d3-transition/src/interrupt.js",
+        "node_modules/d3-transition/src/selection/interrupt.js",
+        "node_modules/d3-transition/src/transition/tween.js",
+        "node_modules/d3-transition/src/transition/interpolate.js",
+        "node_modules/d3-transition/src/transition/attr.js",
+        "node_modules/d3-transition/src/transition/attrTween.js",
+        "node_modules/d3-transition/src/transition/delay.js",
+        "node_modules/d3-transition/src/transition/duration.js",
+        "node_modules/d3-transition/src/transition/ease.js",
+        "node_modules/d3-transition/src/transition/easeVarying.js",
+        "node_modules/d3-transition/src/transition/filter.js",
+        "node_modules/d3-transition/src/transition/merge.js",
+        "node_modules/d3-transition/src/transition/on.js",
+        "node_modules/d3-transition/src/transition/remove.js",
+        "node_modules/d3-transition/src/transition/select.js",
+        "node_modules/d3-transition/src/transition/selectAll.js",
+        "node_modules/d3-transition/src/transition/selection.js",
+        "node_modules/d3-transition/src/transition/style.js",
+        "node_modules/d3-transition/src/transition/styleTween.js",
+        "node_modules/d3-transition/src/transition/text.js",
+        "node_modules/d3-transition/src/transition/textTween.js",
+        "node_modules/d3-transition/src/transition/transition.js",
+        "node_modules/d3-transition/src/transition/end.js",
+        "node_modules/d3-transition/src/transition/index.js",
+        "node_modules/d3-transition/src/selection/transition.js",
+        "node_modules/d3-transition/src/selection/index.js"
+      ]
+    },
+    {
+      "name": "d3-zoom",
+      "version": "3.0.0",
+      "license": "ISC",
+      "installedPath": "node_modules/d3-zoom",
+      "lockfileIntegrity": "sha512-b8AmV3kfQaqWAuacbPuNbL6vahnOJflOhexLzMMNLga62+/nh0JzvJ0aO/5a5MVgUFGS7Hu1P9P03o3fJkDCyw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/d3-zoom--3.0.0--LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 9335,
+      "inputFiles": [
+        "node_modules/d3-zoom/src/constant.js",
+        "node_modules/d3-zoom/src/event.js",
+        "node_modules/d3-zoom/src/transform.js",
+        "node_modules/d3-zoom/src/noevent.js",
+        "node_modules/d3-zoom/src/zoom.js"
+      ]
+    },
+    {
+      "name": "data-bind-mapper",
+      "version": "1.0.3",
+      "license": "MIT",
+      "installedPath": "node_modules/data-bind-mapper",
+      "lockfileIntegrity": "sha512-QmU3lyEnbENQPo0M1F9BMu4s6cqNNp8iJA+b/HP2sSb7pf3dxwF3+EP1eO69rwBfH9kFJ1apmzrtogAmVt2/Xw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/data-bind-mapper--1.0.3--LICENSE",
+          "sha256": "bbba7cb786b64e6b7f9d7cb6dacae5c78898752f7c60d3fc04c13ca67e4dc7f2"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 3744,
+      "inputFiles": [
+        "node_modules/data-bind-mapper/dist/data-bind-mapper.mjs"
+      ]
+    },
+    {
+      "name": "float-tooltip",
+      "version": "1.7.5",
+      "license": "MIT",
+      "installedPath": "node_modules/float-tooltip",
+      "lockfileIntegrity": "sha512-/kXzuDnnBqyyWyhDMH7+PfP8J/oXiAavGzcRxASOMRHFuReDtofizLLJsf7nnDLAfEaMW4pVWaXrAjtnglpEkg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/float-tooltip--1.7.5--LICENSE",
+          "sha256": "07e7bf38169a0e26e088a0a6e6ba7f60704b2d0442c4433044169924c68ba732"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 5205,
+      "inputFiles": [
+        "node_modules/float-tooltip/dist/float-tooltip.mjs"
+      ]
+    },
+    {
+      "name": "force-graph",
+      "version": "1.52.0",
+      "license": "MIT",
+      "installedPath": "node_modules/force-graph",
+      "lockfileIntegrity": "sha512-0fpxrZzW6qwm9zM7wgh54d7GbxQfQSDV71I0apo+75PVYQPpPHGVPQFLsE9WAu+hOS4VdLd53g0Hua/bxDJKSg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/force-graph--1.52.0--LICENSE",
+          "sha256": "5b6dc9ce44c7b73620b191c567339212bd00537af46fdedaf98304c34214cc9c"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 22542,
+      "inputFiles": [
+        "node_modules/force-graph/dist/force-graph.mjs"
+      ]
+    },
+    {
+      "name": "index-array-by",
+      "version": "1.4.2",
+      "license": "MIT",
+      "installedPath": "node_modules/index-array-by",
+      "lockfileIntegrity": "sha512-SP23P27OUKzXWEC/TOyWlwLviofQkCSCKONnc62eItjp69yCZZPqDQtr3Pw5gJDnPeUMqExmKydNZaJO0FU9pw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/index-array-by--1.4.2--LICENSE",
+          "sha256": "5b6dc9ce44c7b73620b191c567339212bd00537af46fdedaf98304c34214cc9c"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 3253,
+      "inputFiles": [
+        "node_modules/index-array-by/dist/index-array-by.mjs"
+      ]
+    },
+    {
+      "name": "internmap",
+      "version": "2.0.3",
+      "license": "ISC",
+      "installedPath": "node_modules/internmap",
+      "lockfileIntegrity": "sha512-5Hh7Y1wQbvY5ooGgPbDaL5iYLAPzMTUrjMulskHLH6wnv/A+1q5rgEaiuqEjB+oxGXIVZs1FF+R/KPN3ZSQYYg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/internmap--2.0.3--LICENSE",
+          "sha256": "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 633,
+      "inputFiles": [
+        "node_modules/internmap/src/index.js"
+      ]
+    },
+    {
+      "name": "kapsule",
+      "version": "1.16.3",
+      "license": "MIT",
+      "installedPath": "node_modules/kapsule",
+      "lockfileIntegrity": "sha512-4+5mNNf4vZDSwPhKprKwz3330iisPrb08JyMgbsdFrimBCKNHecua/WBwvVg3n7vwx0C1ARjfhwIpbrbd9n5wg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/kapsule--1.16.3--LICENSE",
+          "sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 2821,
+      "inputFiles": [
+        "node_modules/kapsule/dist/kapsule.mjs"
+      ]
+    },
+    {
+      "name": "lodash-es",
+      "version": "4.18.1",
+      "license": "MIT",
+      "installedPath": "node_modules/lodash-es",
+      "lockfileIntegrity": "sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/lodash-es--4.18.1--LICENSE",
+          "sha256": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 2680,
+      "inputFiles": [
+        "node_modules/lodash-es/isObject.js",
+        "node_modules/lodash-es/_freeGlobal.js",
+        "node_modules/lodash-es/_root.js",
+        "node_modules/lodash-es/now.js",
+        "node_modules/lodash-es/_trimmedEndIndex.js",
+        "node_modules/lodash-es/_baseTrim.js",
+        "node_modules/lodash-es/_Symbol.js",
+        "node_modules/lodash-es/_getRawTag.js",
+        "node_modules/lodash-es/_objectToString.js",
+        "node_modules/lodash-es/_baseGetTag.js",
+        "node_modules/lodash-es/isObjectLike.js",
+        "node_modules/lodash-es/isSymbol.js",
+        "node_modules/lodash-es/toNumber.js",
+        "node_modules/lodash-es/debounce.js",
+        "node_modules/lodash-es/throttle.js"
+      ]
+    },
+    {
+      "name": "ngraph.events",
+      "version": "1.4.0",
+      "license": "BSD-3-Clause",
+      "installedPath": "node_modules/ngraph.events",
+      "lockfileIntegrity": "sha512-NeDGI4DSyjBNBRtA86222JoYietsmCXbs8CEB0dZ51Xeh4lhVl1y3wpWLumczvnha8sFQIW4E0vvVWwgmX2mGw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/ngraph.events--1.4.0--LICENSE",
+          "sha256": "a70b73ddfbc2ce8a01e2f66a50fff4c37c052b8602a95842a54cbd1be2c463e6"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 1916,
+      "inputFiles": [
+        "node_modules/ngraph.events/dist/ngraph.events.cjs",
+        "node_modules/ngraph.events/index.js"
+      ]
+    },
+    {
+      "name": "ngraph.forcelayout",
+      "version": "3.3.1",
+      "license": "BSD-3-Clause",
+      "installedPath": "node_modules/ngraph.forcelayout",
+      "lockfileIntegrity": "sha512-MKBuEh1wujyQHFTW57y5vd/uuEOK0XfXYxm3lC7kktjJLRdt/KEKEknyOlc6tjXflqBKEuYBBcu7Ax5VY+S6aw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/ngraph.forcelayout--3.3.1--LICENSE",
+          "sha256": "28b2d0a69b4f870bc9d181ddef39e117e2db3a64816d83db3a67669f65e7083d"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 24104,
+      "inputFiles": [
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/getVariableName.js",
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/createPatternBuilder.js",
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/generateCreateBody.js",
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/generateQuadTree.js",
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/generateBounds.js",
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/generateCreateDragForce.js",
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/generateCreateSpringForce.js",
+        "node_modules/ngraph.forcelayout/lib/codeGenerators/generateIntegrator.js",
+        "node_modules/ngraph.forcelayout/lib/spring.js",
+        "node_modules/ngraph.forcelayout/lib/createPhysicsSimulator.js",
+        "node_modules/ngraph.forcelayout/index.js"
+      ]
+    },
+    {
+      "name": "ngraph.graph",
+      "version": "20.1.2",
+      "license": "BSD-3-Clause",
+      "installedPath": "node_modules/ngraph.graph",
+      "lockfileIntegrity": "sha512-W/G3GBR3Y5UxMLHTUCPP9v+pbtpzwuAEIqP5oZV+9IwgxAIEZwh+Foc60iPc1idlnK7Zxu0p3puxAyNmDvBd0Q==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/ngraph.graph--20.1.2--LICENSE",
+          "sha256": "54dcd2d143f95c33650b436731c6119554f8e825f9efc5d500b6585cd6865719"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 3474,
+      "inputFiles": [
+        "node_modules/ngraph.graph/index.js"
+      ]
+    },
+    {
+      "name": "ngraph.merge",
+      "version": "1.0.0",
+      "license": "MIT",
+      "installedPath": "node_modules/ngraph.merge",
+      "lockfileIntegrity": "sha512-5J8YjGITUJeapsomtTALYsw7rFveYkM+lBj3QiYZ79EymQcuri65Nw3knQtFxQBU1r5iOaVRXrSwMENUPK62Vg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/ngraph.merge--1.0.0--LICENSE",
+          "sha256": "e9b1ba0cc96533c469b1c76b2769e8d92a6426d53237f87efa09d599af76a520"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 231,
+      "inputFiles": [
+        "node_modules/ngraph.merge/index.js"
+      ]
+    },
+    {
+      "name": "ngraph.random",
+      "version": "1.2.0",
+      "license": "BSD-3-Clause",
+      "installedPath": "node_modules/ngraph.random",
+      "lockfileIntegrity": "sha512-4EUeAGbB2HWX9njd6bP6tciN6ByJfoaAvmVL9QTaZSeXrW46eNGA9GajiXiPBbvFqxUWFkEbyo6x5qsACUuVfA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/ngraph.random--1.2.0--LICENSE",
+          "sha256": "3a3f33e4a8dae9e3b64430f4e207435a3169e8f48e54fddc5c9982ca32680977"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 1436,
+      "inputFiles": [
+        "node_modules/ngraph.random/index.js"
+      ]
+    },
+    {
+      "name": "polished",
+      "version": "4.3.1",
+      "license": "MIT",
+      "installedPath": "node_modules/polished",
+      "lockfileIntegrity": "sha512-OBatVyC/N7SCW/FaDHrSd+vn0o5cS855TOmYi4OkdWUMSJCET/xip//ch8xGUvtr3i44X9LVyWwQlRMTN3pwSA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE.md",
+          "saved": "installed-packages/polished--4.3.1--LICENSE.md",
+          "sha256": "671e164460e3edbb93c0e22813d45dd37c1c643c6a7cbddde0f70c8914aab294"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 11230,
+      "inputFiles": [
+        "node_modules/polished/dist/polished.esm.js"
+      ]
+    },
+    {
+      "name": "preact",
+      "version": "10.29.8",
+      "license": "MIT",
+      "installedPath": "node_modules/preact",
+      "lockfileIntegrity": "sha512-ej2aVZ+vZ8WO7tvlQWRM9N63A0KzF9q4mWJfDUHgYaIofWY9hu74QdnQrjoPMmZi2/nZ5gN0bJCQF49xQqx09Q==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/preact--10.29.8--LICENSE",
+          "sha256": "1fe6958409c8c257a70c587a18b6f7f412b179b456630790d30b2ec9a8e4b7d4"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 10935,
+      "inputFiles": [
+        "node_modules/preact/dist/preact.module.js"
+      ]
+    },
+    {
+      "name": "three",
+      "version": "0.186.1",
+      "license": "MIT",
+      "installedPath": "node_modules/three",
+      "lockfileIntegrity": "sha512-blFeqb49wRCSGUGj7gtpfnSGHy2lwDk94RhUmS1c/hTby70kvChbWpkJ4Pm1390LqzzvTmzgXKHPEafJwCb8jA==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/three--0.186.1--LICENSE",
+          "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 1376894,
+      "inputFiles": [
+        "node_modules/three/build/three.module.js",
+        "node_modules/three/build/three.core.js",
+        "node_modules/three/examples/jsm/controls/DragControls.js",
+        "node_modules/three/build/three.webgpu.js",
+        "node_modules/three/examples/jsm/controls/TrackballControls.js",
+        "node_modules/three/examples/jsm/controls/OrbitControls.js",
+        "node_modules/three/examples/jsm/controls/FlyControls.js",
+        "node_modules/three/examples/jsm/shaders/CopyShader.js",
+        "node_modules/three/examples/jsm/postprocessing/Pass.js",
+        "node_modules/three/examples/jsm/postprocessing/ShaderPass.js",
+        "node_modules/three/examples/jsm/postprocessing/MaskPass.js",
+        "node_modules/three/examples/jsm/postprocessing/EffectComposer.js",
+        "node_modules/three/examples/jsm/postprocessing/RenderPass.js"
+      ]
+    },
+    {
+      "name": "three-forcegraph",
+      "version": "1.43.6",
+      "license": "MIT",
+      "installedPath": "node_modules/three-forcegraph",
+      "lockfileIntegrity": "sha512-fayF9Cn6XfSUJOcKUcJ1tg8EQEHP9X3wELzNX/Ik3TxnbHTfYuEFspSld7GvK8RwEpsyoJaPbfEGgMTJoiywYg==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/three-forcegraph--1.43.6--LICENSE",
+          "sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 20119,
+      "inputFiles": [
+        "node_modules/three-forcegraph/dist/three-forcegraph.mjs"
+      ]
+    },
+    {
+      "name": "three-render-objects",
+      "version": "1.43.0",
+      "license": "MIT",
+      "installedPath": "node_modules/three-render-objects",
+      "lockfileIntegrity": "sha512-CoGJ7dRJsbtGoR4YhxUQlgocZ4vnmVC0YEFsvTye0DKifHPogoa7zl9knea+3EG2+biDicTC1PW7O02TxlV2vQ==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/three-render-objects--1.43.0--LICENSE",
+          "sha256": "5b6dc9ce44c7b73620b191c567339212bd00537af46fdedaf98304c34214cc9c"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 11242,
+      "inputFiles": [
+        "node_modules/three-render-objects/dist/three-render-objects.mjs"
+      ]
+    },
+    {
+      "name": "tinycolor2",
+      "version": "1.6.0",
+      "license": "MIT",
+      "installedPath": "node_modules/tinycolor2",
+      "lockfileIntegrity": "sha512-XPaBkWQJdsf3pLKJV9p4qN/S+fm2Oj8AIPo1BTUhg5oxkvm9+SVEGFdhyOz7tTdUTfvxMiAs4sp6/eZO2Ew+pw==",
+      "licenseFiles": [
+        {
+          "source": "LICENSE",
+          "saved": "installed-packages/tinycolor2--1.6.0--LICENSE",
+          "sha256": "c6cb470a9ba0a50d57611aeec1f31da609c5aefdbee8eac7f289bcb0e30625fa"
+        }
+      ],
+      "licenseDeclarations": [],
+      "bytesInOutput": 15452,
+      "inputFiles": [
+        "node_modules/tinycolor2/esm/tinycolor.js"
+      ]
+    }
+  ],
+  "bundledPackageCount": 40,
+  "installedButNoNonzeroBundleContribution": [
+    "d3-format@3.1.2",
+    "d3-time-format@4.1.0",
+    "d3-time@3.1.0"
+  ],
+  "uncollectedPackages": [],
+  "declarationOnlyBundledPackages": [
+    "bezier-js@6.1.4"
+  ],
+  "localHttpChecks": [
+    {
+      "url": "http://127.0.0.1:4180/assets/vendor/graph-vendor.js",
+      "status": 200,
+      "bytes": 1641694,
+      "matchesFile": true
+    },
+    {
+      "url": "http://127.0.0.1:4180/assets/vendor/graph-vendor.js.LEGAL.txt",
+      "status": 200,
+      "bytes": 685,
+      "matchesFile": true
+    },
+    {
+      "url": "http://127.0.0.1:4180/assets/vendor/THIRD-PARTY-UI-LICENSES.txt",
+      "status": 200,
+      "bytes": 52039,
+      "matchesFile": true
+    }
+  ],
+  "localModifications": [
+    {
+      "package": "3d-force-graph@1.80.1",
+      "file": "dist/3d-force-graph.mjs",
+      "appliedBy": "scripts/build-ui.mjs esbuild onLoad transform",
+      "purpose": "Avoid synthetic touch pointerup without pointerId reaching Three r186 OrbitControls at node drag release; reconnect controls using their public lifecycle when available.",
+      "upgradeGuard": "Build fails unless exact upstream code fragment occurs exactly once.",
+      "sourceFileSha256": "ed52cecec5d939a872ef1eba7313c75e21044dc37e0a3ae34dfdbe805f0c59b4",
+      "buildScriptSha256": "f282f7804616d8eeec87317c9420de74508798006e61932ee2838825e43a4373",
+      "license": "MIT retained in original installed package and third-party notices",
+      "disclosedInBundleBanner": true
+    }
+  ]
+}

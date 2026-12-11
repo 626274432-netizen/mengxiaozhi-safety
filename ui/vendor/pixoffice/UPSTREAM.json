@@ -1,0 +1,32 @@
+{
+  "officialRepository": "https://github.com/workbzw/pixoffice",
+  "commit": "1f9baee961d33ecb7bcd50dc98182fa72f128254",
+  "upstreamPath": "packages/runtime/src/orthogonalPath.ts",
+  "upstreamSha256": "afaf5cd9404e5e6c246f110978f8f2bbb5c131a7e0b801e725653d35914a4ca8",
+  "localPath": "ui/vendor/pixoffice/orthogonalPath.ts",
+  "localSha256": "ca895ec63ceb92c0c98f949b7c467f48ea265ec1474162dee94518e35a752832",
+  "license": "MIT",
+  "licenseSha256": "996ff8793a1db76f7e59007d6302c87b514853de765aa40da7eb26955c54593e",
+  "changes": [
+    "Added copyright/source/commit header.",
+    "Changed type-only Point import from ./model.ts to local ./point.ts.",
+    "No function implementation changes."
+  ],
+  "exports": [
+    "pathDistance",
+    "axisAligned",
+    "compactPath",
+    "comparePaths",
+    "elbowPaths",
+    "shortenPath"
+  ],
+  "runtimeDependencies": [],
+  "notIncluded": [
+    "React",
+    "PixiJS",
+    "office/character artwork",
+    "A* implementation",
+    "SceneRuntime/scheduling",
+    "HTTP/SSE adapters"
+  ]
+}

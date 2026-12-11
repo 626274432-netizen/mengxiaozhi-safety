@@ -1,0 +1,26 @@
+bezier-js 6.1.4 — upstream license declaration evidence
+
+Official repository: https://github.com/Pomax/bezierjs
+Official README: https://github.com/Pomax/bezierjs/blob/master/README.md#license
+Source package: node_modules/bezier-js, version 6.1.4, as fixed in package-lock.json
+Checked on: 2026-10-19
+
+The published package does not contain a standalone full LICENSE file. The following declarations are copied verbatim from the installed package. These are declarations, not a reconstructed upstream full license.
+
+package.json metadata:
+license: MIT
+author: Pomax
+
+src/bezier.js opening comment:
+/**
+  A javascript Bezier curve library by Pomax.
+
+  Based on http://pomax.github.io/bezierinfo
+
+  This code is MIT licensed.
+**/
+
+README.md License section:
+## License
+
+This code is MIT licensed.

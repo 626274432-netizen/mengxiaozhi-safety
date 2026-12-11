@@ -1,0 +1,71 @@
+{
+  "release": "2.0.0-local",
+  "verified_at": "2026-10-19T22:26:18.139372+08:00",
+  "deployment": "local-only",
+  "url": "http://localhost:4180/",
+  "automated_tests": {
+    "passed": 81,
+    "failed": 0,
+    "skipped": 0,
+    "command": "npm test",
+    "output": "docs/test-results.txt"
+  },
+  "ui": {
+    "date": "2026-10-19",
+    "scope": "Agency product/UX/UI local frontend acceptance",
+    "base_url": "http://localhost:4180",
+    "test_project_id": "f2d493af-fc59-4f3a-b220-c5f2674ba657",
+    "test_project_label": "北疆化工 · 虚构体验企业",
+    "real_browser": "Chrome via CUA",
+    "passed": [
+      "bootstrap shows persistent local workspace without demo counters",
+      "UI creates separate fictional sample project with 4 source documents and 1 training relation gap",
+      "local API uploads sample CSV and parses two source locations",
+      "UI adds P002 training using employee ID/version/date/passed/document/locator",
+      "UI saves and obtains current records complete with historical late-training issue retained",
+      "reload preserves 5 original documents and edited work",
+      "home retains historical issue in priority work and issues list",
+      "single-task graph marks historical training issue red while showing current records complete independently",
+      "3034 has 20 elements,5 distinct actual originals,9 links;4.5 has 3 real references",
+      "demo mode shows original demo data and return restores local data",
+      "regulations uses25-source API library,3034 search returns actual metadata and coverage state",
+      "reparse button successfully re-extracts original with2segments",
+      "AI analyze is disabled when model configuration is unavailable",
+      "390x844 viewport has no horizontal overflow and defaults to textual result before graph;expand graph works",
+      "browser console has no captured error logs"
+    ],
+    "limitations": [
+      "Chrome automated fileChooser.setFiles blocked by extension Allow access to file URLs setting; extension permissions were not changed. Same fixture was uploaded through authenticated local API, then edited and verified through actual UI.",
+      "No remote mobile synchronization or production multiuser authentication claimed.",
+      "127.0.0.1 entry initially returned Host reject in Chrome;localhost entry used successfully."
+    ],
+    "screenshots": [
+      "tmp/local-v2-home-desktop.png",
+      "tmp/local-v2-graph-desktop.png",
+      "tmp/local-v2-mobile-graph.png"
+    ],
+    "cleanup": "viewport override reset;agent-created Chrome tab closed;local service left running under parent agent control"
+  },
+  "dependency_audit": {
+    "moderate": 3,
+    "high": 0,
+    "critical": 0,
+    "notes": "docs/dependency-review.md",
+    "raw": "docs/dependency-audit.json"
+  },
+  "model": {
+    "harness_integration": "unconfigured",
+    "live_model_tested": false,
+    "existing_harness_changed": false
+  },
+  "data_storage": "homepage/.local-data/ (ignored private local data)",
+  "startup": "启动蒙小智.command",
+  "untested_or_not_implemented": [
+    "Full national and Inner Mongolia legal service and monthly updates",
+    "Live government reporting",
+    "Live scene integrations",
+    "Cross-device sync and multi-user access",
+    "Real model connectivity"
+  ],
+  "cloud_published": false
+}

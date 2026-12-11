@@ -1,0 +1,14 @@
+✔ an obstacle removes the unsafe elbow while retaining the other orthogonal route (0.5675ms)
+✔ blocked elbows return no route instead of manufacturing A-star reachability (0.073041ms)
+✔ compaction preserves a reversal rather than changing the intended walk (0.082917ms)
+✔ shortening a detour respects a blocked wall and preserves both endpoints (0.138042ms)
+✔ helper output does not mutate the source coordinates owned by business data (0.085917ms)
+✔ exports and runtime boundaries are explicit and empty input remains empty (0.045875ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 41.564208

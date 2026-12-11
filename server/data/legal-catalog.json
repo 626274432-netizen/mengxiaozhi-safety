@@ -1,0 +1,1422 @@
+{
+  "version": "2026-10-20.1",
+  "verifiedOn": "2026-10-20",
+  "coverage": "本轮有界官方核验登记；保留版本变化和衔接未知项，不是完整现行法规库。",
+  "entries": [
+    {
+      "id": "work-safety-law",
+      "title": "中华人民共和国安全生产法",
+      "aliases": [
+        "安全生产法"
+      ],
+      "citedVersions": [
+        "2021年修正"
+      ],
+      "currentVersion": "2021年6月10日第三次修正文本",
+      "status": "current",
+      "effectiveFrom": "2021-09-01",
+      "replacedVersions": [
+        "2014"
+      ],
+      "officialUrl": "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml",
+      "verifiedOn": "2026-10-20",
+      "note": "现行登记为2021年第三次修正文本。2014年旧引用需核对修改后的条文，法律本身并未整部废止。",
+      "supportingOfficialUrls": [
+        "https://js.spb.gov.cn/jssyzglj/c202871/202207/e4fc0a93338244f08587119aec9537fd.shtml"
+      ],
+      "citedVersionStatus": "2021年版本与本轮核实版本一致",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2021",
+      "industries": [
+        "*"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://js.spb.gov.cn/jssyzglj/c202871/202207/e4fc0a93338244f08587119aec9537fd.shtml"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "fire-law",
+      "title": "中华人民共和国消防法",
+      "aliases": [
+        "消防法"
+      ],
+      "citedVersions": [
+        "2019年修正"
+      ],
+      "currentVersion": "2021年4月29日第二次修正文本",
+      "status": "current",
+      "effectiveFrom": "2021-04-29",
+      "replacedVersions": [
+        "2019"
+      ],
+      "officialUrl": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_e9e34f0731c249a891ea9c925e17f237.html",
+      "verifiedOn": "2026-10-20",
+      "note": "现行登记包含2021年第二次修正，2019年旧引用需核对变化；工程时点与当前消防管理要求分别审查。",
+      "supportingOfficialUrls": [
+        "https://app.caac.gov.cn/XXGK/XXGK/FLFG/202106/t20210602_207794.html"
+      ],
+      "citedVersionStatus": "2019年旧版本，后有2021年修正",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2021",
+      "industries": [
+        "*"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://app.caac.gov.cn/XXGK/XXGK/FLFG/202106/t20210602_207794.html"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "occupational-disease-law",
+      "title": "中华人民共和国职业病防治法",
+      "aliases": [
+        "职业病防治法"
+      ],
+      "citedVersions": [
+        "2017年修正"
+      ],
+      "currentVersion": "2018年12月29日第四次修正文本",
+      "status": "current",
+      "effectiveFrom": "2018-12-29",
+      "replacedVersions": [
+        "2017"
+      ],
+      "officialUrl": "https://www.nhc.gov.cn/zyjks/c100152/201905/ea5d92ee3e6847feb83b662b18e08c84.shtml",
+      "verifiedOn": "2026-10-20",
+      "note": "现行登记包含2018年第四次修正，2017年引用需更新核对。职业危害和用工情况仍须结合企业现状。",
+      "supportingOfficialUrls": [
+        "https://app.caac.gov.cn/XXGK/XXGK/FLFG/201901/t20190110_193990.html",
+        "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191211_1055760.html"
+      ],
+      "citedVersionStatus": "2017年旧版本，后有2018年修正",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2018",
+      "industries": [
+        "*"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://app.caac.gov.cn/XXGK/XXGK/FLFG/201901/t20190110_193990.html",
+        "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191211_1055760.html"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "emergency-plan-measures",
+      "title": "突发事件应急预案管理办法",
+      "aliases": [
+        "国办发〔2013〕101号",
+        "国办发〔2024〕5号"
+      ],
+      "citedVersions": [
+        "国办发〔2013〕101号"
+      ],
+      "currentVersion": "国办发〔2024〕5号修订文本",
+      "status": "current",
+      "effectiveFrom": "2024-01-31",
+      "replacedVersions": [
+        "2013"
+      ],
+      "officialUrl": "https://www.mee.gov.cn/zcwj/gwywj/202402/t20240209_1066122.shtml",
+      "verifiedOn": "2026-10-20",
+      "note": "国办发〔2024〕5号印发新办法，并明确2013年办法同时废止；这是突发事件预案办法，与生产安全事故应急预案管理办法分别使用。",
+      "supportingOfficialUrls": [
+        "https://slcyfh.mem.gov.cn/zwgk/202402/t20240208_487109.html",
+        "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=99913"
+      ],
+      "citedVersionStatus": "2013年办法已被明确废止，由2024年修订文本承接",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2024",
+      "industries": [
+        "*"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://slcyfh.mem.gov.cn/zwgk/202402/t20240208_487109.html",
+        "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=99913"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "inner-mongolia-work-safety-regulation",
+      "title": "内蒙古自治区安全生产条例",
+      "aliases": [
+        "内蒙古安全生产条例"
+      ],
+      "citedVersions": [
+        "2017年5月26日修订"
+      ],
+      "currentVersion": "2022年11月23日修正文本",
+      "status": "current",
+      "effectiveFrom": "2023-01-01",
+      "replacedVersions": [
+        "2017"
+      ],
+      "officialUrl": "https://yjglj.tongliao.gov.cn/zwgk/zfxxgk/fdzdgknr/zfwj/202405/t20240513_777437.html?slb=true",
+      "verifiedOn": "2026-10-20",
+      "note": "2022年修改决定自2023年1月1日起施行。需核对修改后的要求和条号，不能只换引用年份。",
+      "citedVersionStatus": "2017年旧版本，后有2022年修正、2023年施行",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2022",
+      "industries": [
+        "*"
+      ],
+      "region": "内蒙古自治区",
+      "supportingUrls": [],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "special-operation-training",
+      "title": "特种作业人员安全技术培训考核管理规定",
+      "aliases": [
+        "国家安全生产监督管理总局令第30号",
+        "原安监总局令第30号",
+        "应急管理部令第19号"
+      ],
+      "citedVersions": [
+        "原国家安全生产监督管理总局令第30号（2010公布，2013/2015修正）"
+      ],
+      "currentVersion": "应急管理部令第19号（2025年12月17日公布）",
+      "status": "current",
+      "effectiveFrom": "2026-06-01",
+      "replacedVersions": [
+        "2010",
+        "2013",
+        "2015"
+      ],
+      "officialUrl": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202512/t20251219_589179.shtml",
+      "verifiedOn": "2026-10-20",
+      "note": "应急管理部令第19号已于2026年6月1日施行，第49条明确旧规定及其修正版本同时废止。特种作业与特种设备作业的证照要求应分别核对。",
+      "supportingOfficialUrls": [
+        "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/P020251219645117533067.pdf"
+      ],
+      "citedVersionStatus": "旧30号版本已于2026-06-01明确废止",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2025",
+      "industries": [
+        "*"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/P020251219645117533067.pdf"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "hazardous-chemicals-safety-law",
+      "title": "中华人民共和国危险化学品安全法",
+      "aliases": [
+        "危险化学品安全法"
+      ],
+      "citedVersions": [],
+      "currentVersion": "2025年12月27日通过文本",
+      "status": "current",
+      "effectiveFrom": "2026-05-01",
+      "replacedVersions": [],
+      "officialUrl": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2026/art_4e160e51cc134696a183a5f531f097e5.html",
+      "verifiedOn": "2026-10-20",
+      "note": "新法自2026年5月1日起施行。其附则未规定旧条例同时整体废止；当前运行义务需按新法和配套法规的具体条款衔接。",
+      "citedVersionStatus": "本轮需补入的现行新法律；不是未生效草案",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2025",
+      "industries": [
+        "危险化学品"
+      ],
+      "region": "",
+      "supportingUrls": [],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "hazardous-chemicals-regulation",
+      "title": "危险化学品安全管理条例",
+      "aliases": [
+        "国务院令第344号",
+        "国务院令第591号",
+        "国务院令第645号"
+      ],
+      "citedVersions": [
+        "2011年修订，国务院令第591号",
+        "2013年修订，国务院令第645号"
+      ],
+      "currentVersion": "2013年12月7日修改后的条例文本；与2026年新法的具体衔接仍需条文核对",
+      "status": "unknown",
+      "effectiveFrom": "2013-12-07",
+      "replacedVersions": [
+        "2011"
+      ],
+      "officialUrl": "https://xzfg.moj.gov.cn/front/law/detail?LawID=586&Query=%E5%8D%B1%E9%99%A9%E5%8C%96%E5%AD%A6%E5%93%81%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86",
+      "verifiedOn": "2026-10-20",
+      "note": "已找到2013年修改后的官方文本，但本次尚未查明新法施行后旧条例整体废止的正式决定。保留条款衔接待核，不推定全部有效或全部失效。",
+      "supportingOfficialUrls": [
+        "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_7f7163c7940b4c4f8639c6f6c3312ede.html",
+        "https://xxgk.jlcity.gov.cn/gzbm/aqscjd_1/lzyj/202011/t20201123_903119.html"
+      ],
+      "citedVersionStatus": "2011引用应至少考虑2013修改；2026新法衔接需专项核对",
+      "kind": "document",
+      "family": "",
+      "currentCode": "",
+      "versionYear": "2013",
+      "industries": [
+        "危险化学品"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_7f7163c7940b4c4f8639c6f6c3312ede.html",
+        "https://xxgk.jlcity.gov.cn/gzbm/aqscjd_1/lzyj/202011/t20201123_903119.html"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "major-accident-criteria-2017",
+      "title": "化工和危险化学品生产经营单位重大生产安全事故隐患判定标准（试行）",
+      "aliases": [
+        "危化重大隐患判定标准（2017试行）",
+        "化工20条",
+        "安监总管三〔2017〕121号（化工危化附件）"
+      ],
+      "citedVersions": [
+        "安监总管三〔2017〕121号化工危化试行标准"
+      ],
+      "currentVersion": "现有强制性行业准则AQ 3067—2026已经实施；2017试行文件正式废止决定/日期本轮未查明",
+      "status": "unknown",
+      "effectiveFrom": null,
+      "replacedVersions": [],
+      "officialUrl": "https://www.mem.gov.cn/gk/gwgg/agwzlfl/gfxwj/2017/201711/t20171114_242809.shtml",
+      "verifiedOn": "2026-10-20",
+      "note": "AQ 3067—2026已实施，不能仅用旧20条作为当前完整基线。旧文件正式废止决定尚待核；安监总管三〔2017〕121号还包含烟花爆竹标准，不能整体标记废止。",
+      "issuedOn": "2017-11-13",
+      "supportingOfficialUrls": [
+        "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202603/t20260325_598032.shtml?menuid=103",
+        "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260331_598672.shtml"
+      ],
+      "citedVersionStatus": "已有2026强制性准则；2017旧附件正式废止依据待补",
+      "kind": "standard",
+      "family": "AQ3067",
+      "currentCode": "AQ3067-2026",
+      "versionYear": "2026",
+      "industries": [
+        "危险化学品"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202603/t20260325_598032.shtml?menuid=103",
+        "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260331_598672.shtml"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "id": "major-accident-criteria-2026",
+      "title": "化工和危险化学品生产经营企业重大生产安全事故隐患判定准则",
+      "aliases": [
+        "AQ3067—2026",
+        "AQ 3067-2026"
+      ],
+      "citedVersions": [],
+      "currentVersion": "AQ 3067—2026（2026年3月9日发布）",
+      "status": "current",
+      "effectiveFrom": "2026-09-30",
+      "replacedVersions": [],
+      "officialUrl": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202603/t20260325_598032.shtml?menuid=103",
+      "verifiedOn": "2026-10-20",
+      "note": "AQ 3067—2026已于2026年9月30日实施。按规定的企业范围和判定情形逐项核对，不能仅凭专篇中的描述直接判定存在重大事故隐患。",
+      "supportingOfficialUrls": [
+        "https://www.mem.gov.cn/fw/flfgbz/bz/bzwb/202603/t20260325_598035.shtml",
+        "https://www.mem.gov.cn/fw/flfgbz/bz/bzwb/202603/W020260325395148825942.pdf",
+        "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=5067338748DF4BA5E06397BE0A0AEF85",
+        "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260331_598672.shtml"
+      ],
+      "citedVersionStatus": "本轮需补入的现行强制性行业准则",
+      "kind": "standard",
+      "family": "AQ3067",
+      "currentCode": "AQ3067-2026",
+      "versionYear": "2026",
+      "industries": [
+        "危险化学品"
+      ],
+      "region": "",
+      "supportingUrls": [
+        "https://www.mem.gov.cn/fw/flfgbz/bz/bzwb/202603/t20260325_598035.shtml",
+        "https://www.mem.gov.cn/fw/flfgbz/bz/bzwb/202603/W020260325395148825942.pdf",
+        "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=5067338748DF4BA5E06397BE0A0AEF85",
+        "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260331_598672.shtml"
+      ],
+      "verificationDepth": "官方全文沿革、发布及施行信息；未完成企业条款适用性审查"
+    },
+    {
+      "family": "GB30871",
+      "title": "危险化学品企业特殊作业安全规范",
+      "citedVersions": [
+        "GB 30871-2014"
+      ],
+      "currentVersion": "GB 30871-2022",
+      "status": "current",
+      "effectiveFrom": "2022-10-01",
+      "replacedVersions": [
+        "GB30871-2014"
+      ],
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=DAB6B92C0762FC96E05397BE0A0A5F84",
+      "verifiedOn": "2026-10-20",
+      "note": "官方目录显示 GB 30871-2022 现行并全部代替 GB 30871-2014。旧版名称为《化学品生产单位特殊作业安全规范》。仅确认引用版本需更新核对；是否适用于本企业、作业类型及既往行为须另行判断。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "现行替代版本实施日期",
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=DAB6B92C0762FC96E05397BE0A0A5F84",
+          "title": "全国标准信息公共服务平台：GB 30871-2022",
+          "authority": "official",
+          "supports": [
+            "现行状态",
+            "全部代替关系",
+            "实施日期"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "GB30871-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "GB 30871"
+      ],
+      "currentCode": "GB30871-2022",
+      "aliases": [
+        "化学品生产单位特殊作业安全规范"
+      ],
+      "amendedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=DAB6B92C0762FC96E05397BE0A0A5F84"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "AQ/T3034",
+      "title": "化工过程安全管理导则",
+      "citedVersions": [
+        "AQ/T 3034-2010"
+      ],
+      "currentVersion": "AQ/T 3034-2022",
+      "status": "current",
+      "effectiveFrom": "2023-04-01",
+      "replacedVersions": [
+        "AQ/T3034-2010"
+      ],
+      "officialUrl": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=F2714B32FAB23E0FE05397BE0A0A41B8",
+      "verifiedOn": "2026-10-20",
+      "note": "官方行业标准目录和应急管理部 2022 年第 7 号公告确认替代关系及实施日期。旧版名称为《化工企业工艺安全管理实施导则》。本项是 AQ/T 推荐性行业标准；文件中若省略 /T，不能仅据简写把它识别为另一项强制性标准。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "现行替代版本实施日期",
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=F2714B32FAB23E0FE05397BE0A0A41B8",
+          "title": "全国标准信息公共服务平台：AQ/T 3034-2022",
+          "authority": "official",
+          "supports": [
+            "现行状态",
+            "全部代替关系",
+            "实施日期"
+          ],
+          "access": "official_page_opened"
+        },
+        {
+          "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202212/t20221213_433289.shtml",
+          "title": "应急管理部 2022 年第 7 号公告",
+          "authority": "official",
+          "supports": [
+            "发布",
+            "替代关系",
+            "实施日期"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "AQ-T3034-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "AQ/T 3034"
+      ],
+      "currentCode": "AQ/T3034-2022",
+      "aliases": [
+        "化工企业工艺安全管理实施导则"
+      ],
+      "amendedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=F2714B32FAB23E0FE05397BE0A0A41B8",
+        "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202212/t20221213_433289.shtml"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "AQ3035",
+      "title": "危险化学品重大危险源安全监控通用技术规范",
+      "citedVersions": [
+        "AQ 3035-2010"
+      ],
+      "currentVersion": "AQ 3035-2010",
+      "status": "related_update",
+      "effectiveFrom": "2011-05-01",
+      "replacedVersions": [],
+      "officialUrl": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F1DD69BB19E05397BE0A0AB44A",
+      "verifiedOn": "2026-10-20",
+      "note": "截至核验时官方行业标准目录仍标为现行；未核得将本项整本废止的正式公告，故不得自动标记失效。应急管理部说明 GB 17681-2024 已整合本项相关要求，该国家标准自 2025-06-01 实施。需结合适用范围、条款关系及企业实际另行审核，不将目录现行等同于所有旧条款仍可独立执行。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "目录中本项 AQ 2010 版的实施日期；相关新国标实施日期见 relatedStandards",
+      "formalWholeStandardRepeal": "unknown",
+      "relatedStandards": [
+        {
+          "version": "GB 17681-2024",
+          "title": "危险化学品重大危险源安全监控技术规范",
+          "status": "current",
+          "effectiveFrom": "2025-06-01",
+          "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=281E70489DFEC9D3E06397BE0A0A73E0",
+          "relationship": "整合 AQ 3035-2010、AQ 3036-2010 相关要求；官方国家标准目录所列全部代替对象为 GB 17681-1999。不能据整合要求推定两项 AQ 已整本废止。",
+          "replacedVersions": [
+            "GB 17681-1999"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F1DD69BB19E05397BE0A0AB44A",
+          "title": "全国标准信息公共服务平台：AQ 3035-2010",
+          "authority": "official",
+          "supports": [
+            "目录现行状态",
+            "原实施日期"
+          ],
+          "access": "official_page_opened"
+        },
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=281E70489DFEC9D3E06397BE0A0A73E0",
+          "title": "全国标准信息公共服务平台：GB 17681-2024",
+          "authority": "official",
+          "supports": [
+            "相关新国标现行状态",
+            "实施日期",
+            "全部代替 GB 17681-1999"
+          ],
+          "access": "official_page_opened"
+        },
+        {
+          "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202412/t20241227_516009.shtml",
+          "title": "应急管理部：危险化学品重大危险源安全监控技术规范相关发布说明",
+          "authority": "official",
+          "supports": [
+            "整合 AQ 3035、AQ 3036 相关要求；非 AQ 整本废止公告"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "AQ3035-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "AQ 3035"
+      ],
+      "currentCode": "AQ3035-2010",
+      "aliases": [],
+      "amendedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F1DD69BB19E05397BE0A0AB44A",
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=281E70489DFEC9D3E06397BE0A0A73E0",
+        "https://www.mem.gov.cn/xw/yjglbgzdt/202412/t20241227_516009.shtml"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "AQ3036",
+      "title": "危险化学品重大危险源 罐区现场安全监控装置设置规范",
+      "citedVersions": [
+        "AQ 3036-2010"
+      ],
+      "currentVersion": "AQ 3036-2010",
+      "status": "related_update",
+      "effectiveFrom": "2011-05-01",
+      "replacedVersions": [],
+      "officialUrl": "https://std.samr.gov.cn/hb/search/stdHBDetailedCNF?id=8B1827F1EC16BB19E05397BE0A0AB44A",
+      "verifiedOn": "2026-10-20",
+      "note": "截至核验时官方行业标准目录仍标为现行；未核得将本项整本废止的正式公告，故不得自动标记失效。应急管理部说明 GB 17681-2024 已整合本项相关要求，该国家标准自 2025-06-01 实施。需结合适用范围、条款关系及企业实际另行审核，不将目录现行等同于所有旧条款仍可独立执行。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "目录中本项 AQ 2010 版的实施日期；相关新国标实施日期见 relatedStandards",
+      "formalWholeStandardRepeal": "unknown",
+      "relatedStandards": [
+        {
+          "version": "GB 17681-2024",
+          "title": "危险化学品重大危险源安全监控技术规范",
+          "status": "current",
+          "effectiveFrom": "2025-06-01",
+          "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=281E70489DFEC9D3E06397BE0A0A73E0",
+          "relationship": "整合 AQ 3035-2010、AQ 3036-2010 相关要求；官方国家标准目录所列全部代替对象为 GB 17681-1999。不能据整合要求推定两项 AQ 已整本废止。",
+          "replacedVersions": [
+            "GB 17681-1999"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/hb/search/stdHBDetailedCNF?id=8B1827F1EC16BB19E05397BE0A0AB44A",
+          "title": "全国标准信息公共服务平台：AQ 3036-2010",
+          "authority": "official",
+          "supports": [
+            "目录现行状态",
+            "原实施日期"
+          ],
+          "access": "official_page_opened"
+        },
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=281E70489DFEC9D3E06397BE0A0A73E0",
+          "title": "全国标准信息公共服务平台：GB 17681-2024",
+          "authority": "official",
+          "supports": [
+            "相关新国标现行状态",
+            "实施日期",
+            "全部代替 GB 17681-1999"
+          ],
+          "access": "official_page_opened"
+        },
+        {
+          "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202412/t20241227_516009.shtml",
+          "title": "应急管理部：危险化学品重大危险源安全监控技术规范相关发布说明",
+          "authority": "official",
+          "supports": [
+            "整合 AQ 3035、AQ 3036 相关要求；非 AQ 整本废止公告"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "AQ3036-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "AQ 3036"
+      ],
+      "currentCode": "AQ3036-2010",
+      "aliases": [],
+      "amendedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/hb/search/stdHBDetailedCNF?id=8B1827F1EC16BB19E05397BE0A0AB44A",
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=281E70489DFEC9D3E06397BE0A0A73E0",
+        "https://www.mem.gov.cn/xw/yjglbgzdt/202412/t20241227_516009.shtml"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "GB15603",
+      "title": "危险化学品仓库储存通则",
+      "citedVersions": [
+        "GB 15603-1995"
+      ],
+      "currentVersion": "GB 15603-2022",
+      "status": "current",
+      "effectiveFrom": "2023-07-01",
+      "replacedVersions": [
+        "GB15603-1995"
+      ],
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F113142E3FD44B65E05397BE0A0A5AB9",
+      "verifiedOn": "2026-10-20",
+      "note": "官方目录显示新版现行并全部代替 GB 15603-1995，旧版名称为《常用化学危险品贮存通则》。替代关系不等于该企业所有仓储单元已完成适用性和条文符合性审核。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "现行替代版本实施日期",
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F113142E3FD44B65E05397BE0A0A5AB9",
+          "title": "全国标准信息公共服务平台：GB 15603-2022",
+          "authority": "official",
+          "supports": [
+            "现行状态",
+            "全部代替关系",
+            "实施日期"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "GB15603-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "GB 15603"
+      ],
+      "currentCode": "GB15603-2022",
+      "aliases": [
+        "常用化学危险品贮存通则"
+      ],
+      "amendedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=F113142E3FD44B65E05397BE0A0A5AB9"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "GB/T29639",
+      "title": "生产经营单位生产安全事故应急预案编制导则",
+      "citedVersions": [
+        "GB/T 29639-2013"
+      ],
+      "currentVersion": "GB/T 29639-2020",
+      "status": "current",
+      "effectiveFrom": "2021-04-01",
+      "replacedVersions": [
+        "GB/T29639-2013"
+      ],
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=B13990C15C4D5DDAE05397BE0A0A0D35",
+      "verifiedOn": "2026-10-20",
+      "note": "官方目录确认新版现行、替代 2013 版。GB/T 为推荐性国家标准；具体义务还须结合适用法规、应急预案管理要求、引用关系及企业制度确认。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "现行替代版本实施日期",
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=B13990C15C4D5DDAE05397BE0A0A0D35",
+          "title": "全国标准信息公共服务平台：GB/T 29639-2020",
+          "authority": "official",
+          "supports": [
+            "现行状态",
+            "全部代替关系",
+            "实施日期"
+          ],
+          "access": "official_page_opened"
+        },
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7EB37D3A7E05397BE0A0AB82A",
+          "title": "全国标准信息公共服务平台：GB/T 29639-2013",
+          "authority": "official",
+          "supports": [
+            "旧版废止状态及日期"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "GB-T29639-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "GB/T 29639"
+      ],
+      "currentCode": "GB/T29639-2020",
+      "aliases": [],
+      "amendedVersions": [],
+      "industries": [
+        "*"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=B13990C15C4D5DDAE05397BE0A0A0D35",
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7EB37D3A7E05397BE0A0AB82A"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "GB2894",
+      "title": "安全色和安全标志",
+      "citedVersions": [
+        "GB 2893-2008"
+      ],
+      "currentVersion": "GB 2894-2025",
+      "status": "current",
+      "effectiveFrom": "2026-03-01",
+      "replacedVersions": [
+        "GB2893-2008",
+        "GB2894-2008",
+        "GB7231-2003"
+      ],
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=36A29D07E2AED444E06397BE0A0ACC4C",
+      "verifiedOn": "2026-10-20",
+      "note": "官方目录显示 GB 2894-2025 现行，全部代替 GB 2893-2008、GB 2894-2008、GB 7231-2003。本记录所核引用的旧版名称为《安全色》。截至 2026-10-20，新版已到实施日期；不能只按标准号家族相同与否判断替代。历史设计文件的引用仍须按设计时间及后续变更要求另审。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "合并后的现行替代版本实施日期",
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=36A29D07E2AED444E06397BE0A0ACC4C",
+          "title": "全国标准信息公共服务平台：GB 2894-2025",
+          "authority": "official",
+          "supports": [
+            "现行状态",
+            "三项全部代替关系",
+            "实施日期"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "GB2894-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "GB 2893"
+      ],
+      "currentCode": "GB2894-2025",
+      "aliases": [
+        "安全色",
+        "安全标志及其使用导则",
+        "工业管路的基本识别色、识别符号和安全标识"
+      ],
+      "amendedVersions": [],
+      "industries": [
+        "*"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=36A29D07E2AED444E06397BE0A0ACC4C"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "GB17945",
+      "title": "消防应急照明和疏散指示系统",
+      "citedVersions": [
+        "GB 17945-2010"
+      ],
+      "currentVersion": "GB 17945-2024",
+      "status": "current",
+      "effectiveFrom": "2025-05-01",
+      "replacedVersions": [
+        "GB17945-2010"
+      ],
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=174881CA8A1E51C6E06397BE0A0A0EBB",
+      "verifiedOn": "2026-10-20",
+      "note": "官方目录确认新版现行并全部代替 2010 版。仅核对标准版本，不据旧引用直接判断已安装系统、产品或既往工程违法；需确认产品及工程适用时点和相关过渡规定。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "现行替代版本实施日期",
+      "sources": [
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=174881CA8A1E51C6E06397BE0A0A0EBB",
+          "title": "全国标准信息公共服务平台：GB 17945-2024",
+          "authority": "official",
+          "supports": [
+            "现行状态",
+            "全部代替关系",
+            "实施日期"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "GB17945-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "GB 17945"
+      ],
+      "currentCode": "GB17945-2024",
+      "aliases": [],
+      "amendedVersions": [],
+      "industries": [
+        "*"
+      ],
+      "supportingUrls": [
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=174881CA8A1E51C6E06397BE0A0A0EBB"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "GB/T50034",
+      "title": "建筑照明设计标准",
+      "citedVersions": [
+        "GB 50034-2013"
+      ],
+      "currentVersion": "GB/T 50034-2024",
+      "status": "current",
+      "effectiveFrom": "2024-08-01",
+      "replacedVersions": [
+        "GB50034-2013"
+      ],
+      "officialUrl": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_777466.html",
+      "verifiedOn": "2026-10-20",
+      "note": "住房城乡建设部 2024 年第 33 号公告明确 GB/T 50034-2024 实施时原 GB 50034-2013 同时废止。编号由 GB 改为 GB/T，匹配时必须保留该变化；不能据推荐性编号推断相关强制性工程建设规范的要求消失。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "新版实施及原标准同时废止日期",
+      "familyAliases": [
+        "GB 50034",
+        "GB/T 50034"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_777466.html",
+          "title": "住房城乡建设部关于发布国家标准《建筑照明设计标准》的公告（2024 年第 33 号）",
+          "authority": "official",
+          "supports": [
+            "新编号",
+            "实施日期",
+            "原标准同时废止"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "GB-T50034-registry",
+      "kind": "standard",
+      "currentCode": "GB/T50034-2024",
+      "aliases": [],
+      "amendedVersions": [],
+      "industries": [
+        "*"
+      ],
+      "supportingUrls": [
+        "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_777466.html"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "GB50016",
+      "title": "建筑设计防火规范",
+      "citedVersions": [
+        "GB 50016-2014（2018年版）"
+      ],
+      "currentVersion": "GB 50016-2014（2018年版）",
+      "status": "partial_update",
+      "effectiveFrom": "2023-06-01",
+      "replacedVersions": [],
+      "officialUrl": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_770016.html",
+      "verifiedOn": "2026-10-20",
+      "note": "住房和城乡建设部 2022 年第 189 号公告发布 GB 55037-2022，并明确废止 GB 50016-2014（2018 年版）所列相关强制性条文；这不是整本废止或整本替代。与通用规范不一致的规定应按公告处理。2026-09-30 国家标准委官方解读仍同时引用 GB 55037-2022 与 GB 50016-2014。本次未建立逐条废止清单和新旧条文映射，不能将本记录解释为其余所有条文已核验有效或适用于本项目。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "GB 55037-2022 实施及公告所列旧强制性条文废止日期；不是 GB 50016 整本废止日期",
+      "currentVersionQualification": "保留基础编号及 2018 年版标识；必须叠加已生效通用规范和条款废止关系，不能独立作全条文现行判定",
+      "relatedStandards": [
+        {
+          "version": "GB 55037-2022",
+          "title": "建筑防火通用规范",
+          "effectiveFrom": "2023-06-01",
+          "relationship": "强制性工程建设规范；公告废止相关旧强制性条文，并规定冲突处理",
+          "officialUrl": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_770016.html"
+        }
+      ],
+      "clauseMapping": "unknown",
+      "sources": [
+        {
+          "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_770016.html",
+          "title": "住房和城乡建设部关于发布国家标准《建筑防火通用规范》的公告（2022 年第 189 号）",
+          "authority": "official",
+          "supports": [
+            "GB 55037 实施日期",
+            "GB 50016 所列相关强制性条文废止",
+            "冲突处理"
+          ],
+          "access": "official_search_index_full_text; direct_fetch_timeout"
+        },
+        {
+          "url": "https://www.sac.gov.cn/xxgk/zcjd/art/2026/art_76167ce3cabf4faf84490bb054471ea1.html",
+          "title": "国家标准委：三项电梯领域国家标准解读材料（2026-09-30）",
+          "authority": "official",
+          "supports": [
+            "近期官方解读仍同时援引 GB 55037-2022 与 GB 50016-2014；仅作辅助佐证"
+          ],
+          "access": "official_page_opened"
+        }
+      ],
+      "id": "GB50016-registry",
+      "kind": "standard",
+      "familyAliases": [
+        "GB 50016"
+      ],
+      "currentCode": "GB50016-2014",
+      "aliases": [],
+      "amendedVersions": [
+        "GB50016-2014"
+      ],
+      "industries": [
+        "*"
+      ],
+      "supportingUrls": [
+        "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_770016.html",
+        "https://www.sac.gov.cn/xxgk/zcjd/art/2026/art_76167ce3cabf4faf84490bb054471ea1.html"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "family": "GB/T50011",
+      "title": "建筑抗震设计标准",
+      "citedVersions": [
+        "GB 50011-2010（2016年版）"
+      ],
+      "currentVersion": "GB/T 50011-2010（2024年局部修订）",
+      "status": "partial_update",
+      "effectiveFrom": "2024-08-01",
+      "replacedVersions": [],
+      "officialUrl": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_778179.html",
+      "verifiedOn": "2026-10-20",
+      "note": "住房城乡建设部 2024 年第 61 号公告批准 GB 50011-2010 局部修订，名称改为《建筑抗震设计标准》，编号改为 GB/T 50011-2010，自 2024-08-01 实施。旧 2016 年版引用需复核，但不能简单按“2010 年编号很旧”或公告局部修订将整本标准判废止。另应考虑已实施 GB 55002-2021；本次未读取其附件并核对每条旧强制性条文的废止映射。",
+      "applicability": "unknown",
+      "clauseReview": "not_performed",
+      "effectiveFromMeaning": "2024 年局部修订、名称及编号变更实施日期",
+      "familyAliases": [
+        "GB 50011",
+        "GB/T 50011"
+      ],
+      "currentVersionQualification": "公告正式编号仍含 2010；括号用于标明已纳入 2024 年局部修订，不是 GB/T 50011-2024",
+      "relatedStandards": [
+        {
+          "version": "GB 55002-2021",
+          "title": "建筑与市政工程抗震通用规范",
+          "effectiveFrom": "2022-01-01",
+          "relationship": "相关强制性通用规范；应另查其附件列明的旧强制性条文废止清单",
+          "officialUrl": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761174.html"
+        }
+      ],
+      "clauseMapping": "unknown",
+      "sources": [
+        {
+          "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_778179.html",
+          "title": "住房城乡建设部关于发布国家标准《建筑抗震设计规范》局部修订的公告（2024 年第 61 号）",
+          "authority": "official",
+          "supports": [
+            "局部修订",
+            "改名",
+            "改编号",
+            "实施日期"
+          ],
+          "access": "official_search_index_full_text; direct_fetch_timeout"
+        },
+        {
+          "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761174.html",
+          "title": "住房和城乡建设部关于发布国家标准《建筑与市政工程抗震通用规范》的公告（2021 年第 61 号）",
+          "authority": "official",
+          "supports": [
+            "相关通用规范发布、实施及冲突处理；未核读废止条文附件"
+          ],
+          "access": "official_search_index_full_text; direct_fetch_timeout"
+        }
+      ],
+      "id": "GB-T50011-registry",
+      "kind": "standard",
+      "currentCode": "GB/T50011-2010",
+      "aliases": [
+        "建筑抗震设计规范"
+      ],
+      "amendedVersions": [
+        "GB50011-2010"
+      ],
+      "industries": [
+        "*"
+      ],
+      "supportingUrls": [
+        "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_778179.html",
+        "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761174.html"
+      ],
+      "verificationDepth": "官方标准目录或发布公告；条款逐条映射未完成"
+    },
+    {
+      "title": "精细化工企业安全管理规范",
+      "family": "AQ3062",
+      "recordVersion": "AQ 3062-2025",
+      "currentVersion": "AQ 3062-2025",
+      "effectiveFrom": "2025-10-18",
+      "status": "current",
+      "officialUrl": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=460FE363356E3776E06397BE0A0A8E7F",
+      "verifiedOn": "2026-10-20",
+      "condition": "先根据原料、生产工艺、产品用途和产品结构核实是否符合第3.1条精细化工企业定义；符合后，覆盖其新建、扩建、改建项目及运行管理。企业名称含“精细化工”、使用危险化学品或有安全设计专篇，均不能单独证明适用。",
+      "note": "强制性行业标准，首次发布。官方元数据为现行。第3.1条以基础化学品或生物质原料深加工成具有特定用途等特征的精细化工产品为判断依据；应采集产品/产能表、原料与反应工艺、设计分类和项目阶段。专篇有线索时应列“待核适用”，不自动确认。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2025-04-17",
+      "nature": "强制性行业标准",
+      "scopeVerification": "官方PDF第1章、第3.1条；本机OCR核读前8页",
+      "scopeOfficialUrl": "https://www.mem.gov.cn/fw/flfgbz/bz/bzwb/202505/P020250513713012729957.pdf",
+      "id": "AQ3062-registry",
+      "kind": "standard",
+      "currentCode": "AQ3062-2025",
+      "replacedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "化工企业可燃液体常压储罐区安全管理规范",
+      "family": "AQ3063",
+      "recordVersion": "AQ 3063-2025",
+      "currentVersion": "AQ 3063-2025",
+      "effectiveFrom": "2026-04-30",
+      "status": "current",
+      "officialUrl": "https://hbba.sacinfo.org.cn/stdDetail/98d7fd225f3de564997cc6a6ddc71d7b6ab109ddf3457c156134f03182ca88e5",
+      "verifiedOn": "2026-10-20",
+      "condition": "核实为化工企业厂区内的地上可燃液体常压储罐区；包括新建、扩建、改建和在役罐区。第3.7条常压储罐阈值为罐顶表压设计压力≤6.9 kPa。可燃液体定义不含液化烃；石油库、石油储备库不在本规范范围。",
+      "note": "已实施，不应继续标记“即将实施”。应采集罐位/厂界、地上或地下、介质及SDS/火灾类别、设计压力、罐型、用途、新建或在役状态。不能凭“甲类罐区”或“甲醇罐”名称直接确认全部条款。该规范与液化烃储罐区AQ3059不是互相替代版本。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2025-10-15",
+      "nature": "强制性行业标准",
+      "scopeVerification": "官方PDF第1章、第3.7和3.11条；本机OCR核读前8页",
+      "scopeOfficialUrl": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202511/W020251103550693357727.pdf",
+      "announcementUrl": "https://www.mem.gov.cn/xw/yjglbgzdt/202511/t20251106_584714.shtml",
+      "id": "AQ3063-registry",
+      "kind": "standard",
+      "currentCode": "AQ3063-2025",
+      "replacedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "化工企业液化烃储罐区安全管理规范",
+      "family": "AQ3059",
+      "recordVersion": "AQ 3059-2023",
+      "currentVersion": "AQ 3059-2023",
+      "effectiveFrom": "2024-04-01",
+      "status": "current",
+      "officialUrl": "https://hbba.sacinfo.org.cn/stdDetail/00ab5f4f78b8c2a6cc9fbc68ddf993c37bed336db3e3baf64de6a6b91ce1f22f",
+      "verifiedOn": "2026-10-20",
+      "condition": "适用化工企业厂区内新建、扩建、改建及在役液化烃储罐区；先核实介质符合第3.1条：15℃蒸气压>0.1 MPa的烃类液体及类似液体，再核对罐型与条款。LNG接收站/天然气液化工厂、地下水封石洞、油气田及净化厂、煤层气制LNG、港口罐区、城镇燃气供应站和LPG/LNG加气站等排除情形须单独判断。",
+      "note": "现行强制性行业标准，首次发布。液化烃不是“所有液体危化品”的同义词；不得因有罐区就套用，也不能仅凭常温形态排除。需要SDS、蒸气压/温度、介质分类、厂界用途和罐型。压力式、半冷冻、全冷冻设施的具体要求需分支适用。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2023-12-20",
+      "nature": "强制性行业标准",
+      "scopeVerification": "官方PDF第1章、第3.1和3.8至3.11条；本机OCR核读前8页",
+      "scopeOfficialUrl": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202401/W020240115733817396848.pdf",
+      "id": "AQ3059-registry",
+      "kind": "standard",
+      "currentCode": "AQ3059-2023",
+      "replacedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "危险化学品企业安全生产标准化通用规范",
+      "family": "GB45673",
+      "recordVersion": "GB 45673-2025",
+      "currentVersion": "GB 45673-2025",
+      "effectiveFrom": "2025-11-01",
+      "status": "current",
+      "officialUrl": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2B5FB91F00A1C10AE3750A6DEF40C749",
+      "verifiedOn": "2026-10-20",
+      "condition": "第1章覆盖危险化学品生产企业、使用危险化学品从事生产的化工企业以及储存危险化学品经营的企业；须核对生产/经营许可、经营是否带储存和实际工艺，而非对全部名称含“化工”的公司无条件生效。第4.1条要求依据经营特点、规模和管理需求确定各管理要素的适用要求。",
+      "note": "现行强制性国家标准，不能把AQ/T3034的20要素文件夹当作本标准全部要求已覆盖或已完成的证明。本标准规范性引用AQ/T3034；两者应做要求与证据映射，保留企业选用档案结构，但适用的强制性要求仍需核对。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2025-04-25",
+      "nature": "强制性国家标准",
+      "scopeVerification": "官方元数据及浙江政府托管标准正文第1章、第2章、第4.1条",
+      "scopeOfficialUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3595/site/attach/0/34858eabe9f849b6ba4fc7fed4afb51d.pdf",
+      "id": "GB45673-registry",
+      "kind": "standard",
+      "currentCode": "GB45673-2025",
+      "replacedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "危险化学品重大危险源安全包保责任管理要求",
+      "family": "AQ3072",
+      "recordVersion": "AQ 3072-2026",
+      "currentVersion": "AQ 3072-2026",
+      "effectiveFrom": "2026-09-30",
+      "status": "current",
+      "officialUrl": "https://www.mem.gov.cn/fw/flfgbz/bz/bzwb/202603/t20260325_598034.shtml",
+      "verifiedOn": "2026-10-20",
+      "condition": "危险化学品生产、经营（有储存）企业及化工（含医药）企业，且依据GB18218辨识存在重大危险源时进入包保分支。先核实单元边界、物质与数量、辨识分级、实际运行状态和每处责任人；排除城镇燃气、地下水封洞库/地下储气库、厂外运输中转仓储站场、港区仓储经营、国防科研生产等范围例外。",
+      "note": "已于2026-09-30实施的强制性行业标准；本轮没有未生效过渡期。适用重大危险源包保时不应仅以内部分工或2021年暂行规定作为唯一现行依据。官方标准第4.1条先要求辨识和分级，第4.2条每处设置三类包保责任人且同处之间不得兼任；不得因设计专篇一处旧等级描述就确认现状等级。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2026-03-09",
+      "nature": "强制性行业标准",
+      "scopeVerification": "应急管理部公告/新闻及官方PDF第1章、第4.1至4.2条",
+      "scopeOfficialUrl": "https://www.mem.gov.cn/fw/flfgbz/bz/bzwb/202603/W020260325393331415128.pdf",
+      "announcementUrl": "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260331_598672.shtml",
+      "id": "AQ3072-registry",
+      "kind": "standard",
+      "currentCode": "AQ3072-2026",
+      "replacedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "危险化学品重大危险源安全监控技术规范",
+      "family": "GB17681",
+      "recordVersion": "GB 17681-2024",
+      "currentVersion": "GB 17681-2024",
+      "effectiveFrom": "2025-06-01",
+      "status": "current",
+      "officialUrl": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=07550FC116FD753A83069D0A0F963891",
+      "verifiedOn": "2026-10-20",
+      "condition": "正文第1章针对危化品生产经营企业及使用危化品从事生产的化工企业，新建、改建、扩建危险化学品建设项目重大危险源的安全监控。需确认企业类型、建设阶段、重大危险源辨识结果、监控对象和系统。排除城镇燃气、地下水封洞库/地下气库、厂外运输中转仓储站场、港区危化品仓储经营及国防科研生产。",
+      "note": "强制性国家标准，代替GB17681-1999。第1章明确项目阶段范围，不能把“有重大危险源”直接等同于每一条新改扩建设计要求对所有在役设施无条件追溯；在役场景还需核对其他适用法规、GB45673和AQ3072对监控的引用及监管要求，不应据此宣称在役无需安全监控。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2024-11-28",
+      "nature": "强制性国家标准",
+      "replaces": [
+        "GB 17681-1999"
+      ],
+      "scopeVerification": "官方国家标准元数据与河南政府托管正文第1章",
+      "scopeOfficialUrl": "https://xcoss.henan.gov.cn/typtfile/20250319/66b4a4d459104a63bbdf8e53c9fd1a2f.pdf",
+      "id": "GB17681-registry",
+      "kind": "standard",
+      "currentCode": "GB17681-2024",
+      "replacedVersions": [
+        "GB17681-1999"
+      ],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "危险化学品重大危险源辨识",
+      "family": "GB18218",
+      "recordVersion": "GB 18218-2018",
+      "currentVersion": "GB 18218-2018",
+      "effectiveFrom": "2019-03-01",
+      "status": "current",
+      "officialUrl": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E976F49B263D7579CCABD419B1E40225",
+      "verifiedOn": "2026-10-20",
+      "condition": "适用于生产、储存、使用或经营危险化学品的生产经营单位。必须按生产/储存单元、化学品及混合物危险性、数量/临界量等数据开展辨识，再核对分级所需参数；“已有危化品”不等于“已构成重大危险源”。排除核/放射性设施相关情形（非放射性处理部门例外）、军事设施、采矿（危化品加工及储存活动例外）、厂外运输和海上油气开采。",
+      "note": "截至2026-10-20官方平台仍列2018版现行，2009及2000版已废止。专篇中的设计数量、单元和等级属于历史设计证据；现状计算需确认现行单元边界和物料数量，保留依据/计算日期/数据版本/人工核对状态，不能由标题直接判级。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2018-11-19",
+      "nature": "强制性国家标准",
+      "replaces": [
+        "GB 18218-2009"
+      ],
+      "scopeVerification": "国家标准元数据与广西政府托管正文第1章；完整计算规则须按正文实现",
+      "scopeOfficialUrl": "https://gxt.gxzf.gov.cn/ztgz/ywzt/mybzwp/mybzphybz/P020211104617225153098.pdf",
+      "id": "GB18218-registry",
+      "kind": "standard",
+      "currentCode": "GB18218-2018",
+      "replacedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "大中型企业安全生产标准化管理体系要求",
+      "family": "GB/T33000",
+      "recordVersion": "GB/T 33000-2025",
+      "currentVersion": "GB/T 33000-2025",
+      "effectiveFrom": "2025-10-31",
+      "status": "current",
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=KajuY28HZsY%3D&mode=p",
+      "verifiedOn": "2026-10-20",
+      "condition": "面向大中型企业安全生产标准化管理体系，先核实企业划型、行业专项规范、采用依据和管理体系范围；推荐性属性应明确标示。不能仅因其为国家标准，就认为它自动取代危化专用强制标准或所有专项行业标准。",
+      "note": "2025-10-31发布并同日实施，全部代替GB/T33000-2016与GB/T43500-2023。官方解读确认其服务大中型企业；本轮核实元数据与官方解读，未对本标准全部条款作逐条适用核验。用户选择企业内部档案结构也不能将适用强制要求降为可选。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2025-10-31",
+      "nature": "推荐性国家标准",
+      "replaces": [
+        "GB/T 33000-2016",
+        "GB/T 43500-2023"
+      ],
+      "scopeVerification": "官方国家标准元数据及市场监管总局解读；非全文逐条评估",
+      "scopeOfficialUrl": "https://www.samr.gov.cn/bzjss/bzjd/art/2025/art_8c4e387ac9cc41388137455912e5107b.html",
+      "id": "GB-T33000-registry",
+      "kind": "standard",
+      "currentCode": "GB/T33000-2025",
+      "replacedVersions": [
+        "GB/T33000-2016"
+      ],
+      "industries": [
+        "*"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "个体防护装备配备规范 第1部分：总则",
+      "family": "GB39800.1",
+      "recordVersion": "GB 39800.1-2020",
+      "currentVersion": "GB 39800.1-2020",
+      "effectiveFrom": "2022-01-01",
+      "status": "current",
+      "officialUrl": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B8071B9B0A429EB6067597A7C98629C9",
+      "verifiedOn": "2026-10-20",
+      "condition": "用于用人单位个体防护装备配备和管理；具体装备取决于岗位、作业环境、危险有害因素和危害程度，需与人员适配。消防用途装备不在其范围。不能仅凭企业行业生成一份固定劳保用品清单即视为符合。",
+      "note": "强制性国家标准现行为2020版；不要误把2024-04-12外文版发布日期当成新版实施日期。已发现修订计划20263012-Q-450，但计划不是已发布实施的新标准；需加入更新跟踪，现阶段不替换2020版。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2020-12-24",
+      "nature": "强制性国家标准",
+      "scopeVerification": "国家标准元数据与衡阳市应急管理局官方范围说明；岗位要求另核全文",
+      "scopeOfficialUrl": "https://www.hengyang.gov.cn/yjj/xxgk/gzdt/gzdt/20220119/i2593023.html",
+      "revisionPlan": {
+        "number": "20263012-Q-450",
+        "status": "revision_project_not_effective_standard",
+        "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=44E0FE7476B1D9EAE06397BE0A0ABCEB"
+      },
+      "id": "GB39800.1-registry",
+      "kind": "standard",
+      "currentCode": "GB39800.1-2020",
+      "replacedVersions": [],
+      "industries": [
+        "*"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "个体防护装备配备规范 第2部分：石油、化工、天然气",
+      "family": "GB39800.2",
+      "recordVersion": "GB 39800.2-2020",
+      "currentVersion": "GB 39800.2-2020",
+      "effectiveFrom": "2022-01-01",
+      "status": "current",
+      "officialUrl": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A37B6FC49DDD6818A8F3DF7448CD3242",
+      "verifiedOn": "2026-10-20",
+      "condition": "作为石油、化工、天然气行业个体防护装备分则候选，与GB39800.1及作业危害辨识共同核对；应先确认企业实际业务、岗位工种、接触介质和危害评估，再匹配具体装备。不能凭公司名称含化工直接按整本标准所有工种配备。",
+      "note": "现行强制性国家标准2020版。官方上海监管指引直接援引第6.1条的按危害辨识与评估选装备要求；本轮未完整取得官方全文，不把商用转载的范围例外当作已核正文。修订计划20263010-Q-450已下达，但不是可替代2020版的实施标准；2024外文版不是新技术版。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2020-12-24",
+      "nature": "强制性国家标准",
+      "scopeVerification": "元数据已官方核实；适用提示依据官方监管指引所引第6.1条，完整第1章及附表仍需全文复核",
+      "scopeOfficialUrl": "https://yjglj.sh.gov.cn/xxgk/xxgkml/jcfb/aqsch/20251013/6515634d6d9943a98138fe6d4ad5f667.html",
+      "revisionPlan": {
+        "number": "20263010-Q-450",
+        "status": "revision_project_not_effective_standard",
+        "officialUrl": "https://std.samr.gov.cn/noc/search/nocPlanDetailed?id=523853E30301D765E06397BE0A0A01B7"
+      },
+      "id": "GB39800.2-registry",
+      "kind": "standard",
+      "currentCode": "GB39800.2-2020",
+      "replacedVersions": [],
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "title": "特种设备使用管理规则",
+      "family": "TSG08",
+      "recordVersion": "TSG 08-2026",
+      "currentVersion": "TSG 08-2026",
+      "effectiveFrom": "2026-05-01",
+      "status": "current",
+      "officialUrl": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_ccfd987974c9490ab5d8c0792593f1d3.html",
+      "verifiedOn": "2026-10-20",
+      "condition": "第1.2条以《特种设备目录》为边界；应逐台按设备种类、用途、压力/容积/介质等参数及目录限值判断是否纳入，并核实使用单位身份、登记和在用状态。企业有设备、反应釜或储罐并不自动意味着全部属于特种设备。",
+      "note": "2026年第6号公告发布，成文2026-02-02、网页发布2026-03-20，自2026-05-01施行；修订TSG08-2017。本轮确认新规则已生效，应在目录内设备的使用管理分支选用2026版；安全技术规范TSG应与GB/AQ标准类别区分。具体检验周期须结合设备专门规程和检验报告，不能由本总规则统一推断。",
+      "enterpriseApplicability": "pending",
+      "publishedOn": "2026-02-02",
+      "webPublishedOn": "2026-03-20",
+      "nature": "特种设备安全技术规范",
+      "replaces": [
+        "TSG 08-2017"
+      ],
+      "scopeVerification": "总局正式公告及许昌市市场监管局托管正文第1.2条",
+      "scopeOfficialUrl": "https://scjg.xuchang.gov.cn/BigFileUpLoadStorage/temp/2026-04-01/9e358b15-16f8-4aa9-8163-7bf78c42b98c/TSG08%E2%80%942026%E7%89%B9%E7%A7%8D%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%88%99.pdf",
+      "id": "TSG08-registry",
+      "kind": "standard",
+      "currentCode": "TSG08-2026",
+      "replacedVersions": [
+        "TSG08-2017"
+      ],
+      "industries": [
+        "*"
+      ],
+      "verificationDepth": "官方元数据、公告及部分适用范围；企业适用性待确认"
+    },
+    {
+      "id": "REG-TRAINING-CURRENT",
+      "title": "生产经营单位安全培训规定",
+      "currentVersion": "2015年第二次修正文本",
+      "currentCode": "",
+      "versionYear": "2015",
+      "family": "",
+      "kind": "document",
+      "status": "current",
+      "officialUrl": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/200601/t20060117_405583.shtml",
+      "verifiedOn": "2026-10-20",
+      "effectiveFrom": "",
+      "replacedVersions": [],
+      "aliases": [],
+      "note": "应急管理部规章页面沿革列明2013及2015修正；特种作业人员培训考核另有2026年施行的19号令，应分别核对。",
+      "industries": [
+        "*"
+      ],
+      "verificationDepth": "官方元数据或规章沿革，企业条款适用性待确认"
+    },
+    {
+      "id": "REG-EMERGENCY-CURRENT",
+      "title": "生产安全事故应急预案管理办法",
+      "currentVersion": "2019年应急管理部令第2号修正文本",
+      "currentCode": "",
+      "versionYear": "2019",
+      "family": "",
+      "kind": "document",
+      "status": "current",
+      "officialUrl": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/201606/t20160603_405633.shtml",
+      "verifiedOn": "2026-10-20",
+      "effectiveFrom": "2019-09-01",
+      "replacedVersions": [
+        "2016"
+      ],
+      "aliases": [],
+      "note": "以应急管理部规章全文沿革为准，与2024年突发事件应急预案管理办法分别核对；不按同名片段混合两部办法。",
+      "industries": [
+        "*"
+      ],
+      "verificationDepth": "官方元数据或规章沿革，企业条款适用性待确认"
+    },
+    {
+      "id": "GB36894-registry",
+      "title": "危险化学品生产装置和储存设施风险基准",
+      "currentVersion": "GB36894-2018",
+      "currentCode": "GB36894-2018",
+      "versionYear": "",
+      "family": "GB36894",
+      "kind": "standard",
+      "status": "current",
+      "officialUrl": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=13CB67D8BF975B11AD98E036EB29F9FD",
+      "verifiedOn": "2026-10-20",
+      "effectiveFrom": "2019-03-01",
+      "replacedVersions": [],
+      "aliases": [
+        "危险化学品生产装置和存储设施个人风险和社会风险基准"
+      ],
+      "note": "官方目录标现行。风险基准需结合装置设施、周边条件和风险分析结果，不可转换成无依据的企业总风险分。",
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据或规章沿革，企业条款适用性待确认"
+    },
+    {
+      "id": "GB30077-registry",
+      "title": "危险化学品单位应急救援物资配备要求",
+      "currentVersion": "GB30077-2023",
+      "currentCode": "GB30077-2023",
+      "versionYear": "",
+      "family": "GB30077",
+      "kind": "standard",
+      "status": "current",
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=0DF3E470FE3282F0E06397BE0A0A7388",
+      "verifiedOn": "2026-10-20",
+      "effectiveFrom": "2024-09-01",
+      "replacedVersions": [
+        "GB30077-2013"
+      ],
+      "aliases": [
+        "危险化学品单位应急救援物资配备标准"
+      ],
+      "note": "官方目录列明2023版现行、替代2013版。配备范围及数量应按企业类别、作业场所和应急队伍要求逐项核对。GB/T30077-2013的引用前缀须另核，不能静默改写。",
+      "industries": [
+        "危险化学品"
+      ],
+      "verificationDepth": "官方元数据或规章沿革，企业条款适用性待确认"
+    }
+  ]
+}

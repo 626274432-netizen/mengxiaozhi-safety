@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-19",
+  "url": "http://localhost:4180/#graph",
+  "deployment": "local-only",
+  "business_data_changed": false,
+  "checks": {
+    "automated_tests": {
+      "passed": 105,
+      "failed": 0,
+      "log": "test-results-ui-refresh.txt"
+    },
+    "actual_browser": [
+      "IAB: rendered 26 nodes and 46 links from 1 saved work and 5 originals",
+      "IAB: background rotation, pause retaining manual control, node click and evidence sidebar",
+      "IAB: original line 2 opens saved document detail; route re-entry renders correctly",
+      "IAB: 3D and 2D switching; search 4 matches with whole work context, Enter focuses, zero matches gives empty state",
+      "IAB: final 3D search dims unrelated nodes and selecting result closes floating results",
+      "IAB: Escape restores expanded view; slash focuses graph search",
+      "Chrome: command search, keyboard selection, real-document navigation, empty state and focus restoration",
+      "Chrome: two consecutive node drags, hover tooltip and adjacency highlight, rotation, 2D/3D after compatibility fix, no new console errors",
+      "Chrome: 390x844 responsive homepage/form/archive/graph expand and restore without horizontal overflow"
+    ],
+    "not_claimed": [
+      "real mobile device touch testing",
+      "large graph performance stress test",
+      "forced WebGL-unavailable fallback",
+      "OS reduce-motion live switching",
+      "measured repeated GPU/RAF disposal"
+    ]
+  },
+  "evidence": [
+    "../tmp/ui-refresh-graph-final.png",
+    "../tmp/ui-refresh-desktop-home-viewport.png",
+    "../tmp/ui-refresh-verification.json",
+    "../tmp/ui-refresh-graph-retest.json",
+    "ui-open-source-sources.md"
+  ],
+  "sha256": {
+    "dist/index.html": "29dcdc8d9a5bd847ac14a60448dd860bb3cee71a601f17f9bd5c761ba72fa292",
+    "dist/assets/graph-explorer.js": "390b5ebb13bca7721448a3a371e7fc5f75a34c5d0334de035b6ef320d862b962",
+    "dist/assets/graph-explorer.css": "bd9654f960dca130f847eb25e5f1cdccca98bc5daf5eea0141e4aef27fc808f1",
+    "dist/assets/graph-model.js": "ae86e485e96779c333809df44683039ad9282ffd211132bad836aad7856ada3c",
+    "dist/assets/ui-refresh.js": "a76c5cdb2d8b2f6112f71d001ce953cd8fce97c1247043bd8f3ecfccd19d20b2",
+    "dist/assets/ui-refresh.css": "41b046e99ffede9f7f7d9a4893a796888ecb3a12ea90d9cfcf795972165d3057",
+    "dist/assets/vendor/graph-vendor.js": "4b7772cbb1f44437d2c02d0e7c9ca8df7ece8aa9f1fd2dd0d2f3e8f5571e8e6a",
+    "scripts/build-ui.mjs": "f282f7804616d8eeec87317c9420de74508798006e61932ee2838825e43a4373"
+  }
+}

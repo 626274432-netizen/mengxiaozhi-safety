@@ -1,0 +1,17 @@
+.DS_Store
+*.log
+node_modules/
+.npm-cache/
+.preview/
+.local-data/
+.local-tools/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+public-site/
+.private-backups/
+*.zip

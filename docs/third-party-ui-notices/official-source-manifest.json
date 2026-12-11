@@ -1,0 +1,62 @@
+[
+  {
+    "repository": "vasturiano/3d-force-graph",
+    "official_url": "https://github.com/vasturiano/3d-force-graph",
+    "checked_on": "2026-10-19",
+    "reference_commit": "5ccd00f47d72a571319da70ccac080bb8e09709f",
+    "license": "MIT",
+    "license_path": "LICENSE",
+    "license_url": "https://github.com/vasturiano/3d-force-graph/blob/5ccd00f47d72a571319da70ccac080bb8e09709f/LICENSE",
+    "saved_license": "vasturiano--3d-force-graph.LICENSE.txt",
+    "license_sha256": "7262e566e874d1ce8cfadace01d4f635f8d704b6bdf7b4345cc028e5faeafded",
+    "scope": "official source snapshot; installed package version tracked separately"
+  },
+  {
+    "repository": "vasturiano/force-graph",
+    "official_url": "https://github.com/vasturiano/force-graph",
+    "checked_on": "2026-10-19",
+    "reference_commit": "0f059c894bf5b7504460b7028b00bc6e4d95f0d9",
+    "license": "MIT",
+    "license_path": "LICENSE",
+    "license_url": "https://github.com/vasturiano/force-graph/blob/0f059c894bf5b7504460b7028b00bc6e4d95f0d9/LICENSE",
+    "saved_license": "vasturiano--force-graph.LICENSE.txt",
+    "license_sha256": "5b6dc9ce44c7b73620b191c567339212bd00537af46fdedaf98304c34214cc9c",
+    "scope": "official source snapshot; installed package version tracked separately"
+  },
+  {
+    "repository": "mrdoob/three.js",
+    "official_url": "https://github.com/mrdoob/three.js",
+    "checked_on": "2026-10-19",
+    "reference_commit": "ad4f951a8643638482f9e40435c653782e8b9541",
+    "license": "MIT",
+    "license_path": "LICENSE",
+    "license_url": "https://github.com/mrdoob/three.js/blob/ad4f951a8643638482f9e40435c653782e8b9541/LICENSE",
+    "saved_license": "mrdoob--three.js.LICENSE.txt",
+    "license_sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "scope": "official source snapshot; installed package version tracked separately"
+  },
+  {
+    "repository": "satnaing/shadcn-admin",
+    "official_url": "https://github.com/satnaing/shadcn-admin",
+    "checked_on": "2026-10-19",
+    "reference_commit": "e16c87f213a5ba5e45964e9b67c792105ec74d26",
+    "license": "MIT",
+    "license_path": "LICENSE",
+    "license_url": "https://github.com/satnaing/shadcn-admin/blob/e16c87f213a5ba5e45964e9b67c792105ec74d26/LICENSE",
+    "saved_license": "satnaing--shadcn-admin.LICENSE.txt",
+    "license_sha256": "d28c723c33a18dfed6af67b1a0ac368724f79bcb80750d3e080dbcf8dedb9e4b",
+    "scope": "official source snapshot; installed package version tracked separately"
+  },
+  {
+    "repository": "magicuidesign/magicui",
+    "official_url": "https://github.com/magicuidesign/magicui",
+    "checked_on": "2026-10-19",
+    "reference_commit": "efe76fc5755eca1142dd4f74c1d6f0ace2887e3c",
+    "license": "MIT",
+    "license_path": "LICENSE.md",
+    "license_url": "https://github.com/magicuidesign/magicui/blob/efe76fc5755eca1142dd4f74c1d6f0ace2887e3c/LICENSE.md",
+    "saved_license": "magicuidesign--magicui.LICENSE.txt",
+    "license_sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba",
+    "scope": "official source snapshot; installed package version tracked separately"
+  }
+]
